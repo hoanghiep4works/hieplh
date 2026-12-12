@@ -1,0 +1,119 @@
+# NGÂN HÀNG CÂU HỎI TIN HỌC LỚP 3 (cách ghi: xem README.md)
+@1|Máy tính và em
+@2|Mạng máy tính và Internet
+@3|Tổ chức lưu trữ, tìm kiếm thông tin
+@4|Đạo đức, pháp luật và văn hoá số
+@5|Ứng dụng tin học
+@6|Giải quyết vấn đề với máy tính
+
+#1|1|1|Thông tin và quyết định
+M|🚦|Em thấy đèn giao thông màu đỏ nên dừng lại. "Đèn đỏ" là gì?|Thông tin|Quyết định|Máy móc|Đồ chơi|Đèn đỏ cho em biết điều cần biết, đó là thông tin.
+M|☔|Trời sắp mưa nên em mang áo mưa. Đâu là quyết định?|Mang áo mưa|Trời sắp mưa|Mây đen|Gió to|Quyết định là việc em chọn làm sau khi có thông tin.
+T|🧠|Thông tin giúp em đưa ra quyết định.|D|Biết thông tin thì em chọn việc làm phù hợp hơn.
+G|🔗|Nối thông tin với quyết định phù hợp|Trống báo vào lớp=Vào lớp học;Trời lạnh=Mặc áo ấm;Đèn xanh=Được đi tiếp
+O|🔢|Sắp xếp đúng trình tự|Nhận thông tin>Suy nghĩ>Quyết định>Hành động|Em nhận thông tin, suy nghĩ, quyết định rồi mới làm.
+
+#2|1|1|Xử lí thông tin
+M|👂|Bộ phận nào giúp em thu nhận âm thanh?|Tai|Mắt|Mũi|Tay|Tai giúp em nghe âm thanh.
+M|🧠|Bộ phận nào của con người xử lí thông tin?|Bộ não|Bàn chân|Mái tóc|Móng tay|Bộ não tiếp nhận và xử lí thông tin.
+T|🤖|Máy giặt tự động cũng có thể xử lí thông tin.|D|Máy giặt nhận lệnh từ nút bấm rồi giặt theo chế độ đã chọn.
+G|🔗|Nối giác quan với việc làm|Mắt=Nhìn hình ảnh;Tai=Nghe tiếng hát;Mũi=Ngửi mùi thơm
+O|➕|Sắp xếp các bước khi em làm một phép tính|Đọc đề bài>Tính trong đầu>Viết kết quả|Thu nhận, xử lí rồi đưa ra kết quả.
+
+#3|1|1|Máy tính và em
+M|🖥️|Bộ phận nào của máy tính dùng để hiển thị hình ảnh?|Màn hình|Bàn phím|Chuột|Thân máy|Màn hình giống như chiếc tivi nhỏ của máy tính.
+M|⌨️|Em dùng thiết bị nào để gõ chữ?|Bàn phím|Màn hình|Loa|Tai nghe|Bàn phím có các phím chữ và số.
+T|📱|Máy tính bảng và điện thoại thông minh cũng là máy tính.|D|Chúng cũng nhận và xử lí thông tin như máy tính.
+G|🔗|Nối thiết bị với công việc|Màn hình=Hiển thị;Bàn phím=Gõ chữ;Chuột=Trỏ và chọn;Loa=Phát âm thanh
+M|📦|Bộ phận nào được coi là "bộ não" điều khiển máy tính để bàn?|Thân máy|Màn hình|Bàn di chuột|Dây điện|Bộ xử lí nằm bên trong thân máy.
+
+#4|1|1|Làm việc với máy tính
+T|🪑|Ngồi thẳng lưng khi dùng máy tính là đúng tư thế.|D|Ngồi thẳng giúp em không bị đau lưng, mỏi cổ.
+T|👀|Nhìn sát vào màn hình sẽ tốt cho mắt.|S|Mắt nên cách màn hình khoảng 50 đến 80 cm.
+T|💧|Em có thể chạm tay ướt vào ổ cắm điện của máy tính.|S|Tay ướt chạm vào điện rất nguy hiểm.
+O|⏻|Sắp xếp các bước tắt máy tính đúng cách (Windows)|Đóng các phần mềm đang mở>Nháy chuột vào nút Start>Chọn Power>Chọn Shut down|Tắt đúng cách giúp máy bền và không mất dữ liệu.
+G|🖱️|Nối thao tác chuột với mô tả|Nháy chuột=Nhấn nút trái một lần;Nháy đúp chuột=Nhấn nút trái hai lần nhanh;Kéo thả chuột=Giữ nút trái rồi di chuyển
+
+#5|1|1|Sử dụng bàn phím
+M|⌨️|Hai phím có gai trên hàng phím cơ sở là|F và J|A và L|D và K|G và H|Gai trên phím F và J giúp em đặt tay đúng chỗ.
+M|✋|Hàng phím nào có các phím A, S, D, F?|Hàng phím cơ sở|Hàng phím trên|Hàng phím dưới|Hàng phím số|Đây là nơi đặt tay khi bắt đầu gõ.
+M|␣|Phím dài nhất dùng để gõ dấu cách là|Phím cách (Space)|Phím Enter|Phím Shift|Phím Tab|Phím cách nằm dưới cùng và gõ bằng ngón cái.
+G|🔗|Nối hàng phím với các phím của nó|Hàng trên=Q W E R;Hàng cơ sở=A S D F;Hàng dưới=Z X C V;Hàng số=1 2 3 4
+T|🖐️|Khi gõ xong một phím, em nên đưa ngón tay về hàng phím cơ sở.|D|Như vậy em gõ nhanh và đúng hơn.
+
+#6|1|2|Khám phá thông tin trên Internet
+M|🌐|Mạng nối các máy tính trên khắp thế giới gọi là|Internet|Tivi|Đài radio|Điện thoại bàn|Internet là mạng máy tính toàn cầu.
+M|🔎|Em có thể làm gì trên Internet?|Xem dự báo thời tiết|Nấu cơm|Quét nhà|Tưới cây|Internet có rất nhiều thông tin để tìm hiểu.
+T|⚠️|Mọi thông tin trên Internet đều phù hợp với trẻ em.|S|Có thông tin không phù hợp, em cần người lớn hướng dẫn.
+T|👨‍👩‍👧|Gặp trang web lạ, em nên hỏi bố mẹ hoặc thầy cô.|D|Người lớn sẽ giúp em tránh nguy hiểm.
+O|🧭|Sắp xếp các bước xem một trang web|Mở trình duyệt>Gõ địa chỉ trang web>Nhấn phím Enter>Xem thông tin|Trình duyệt giúp em vào các trang web.
+
+#7|1|3|Sắp xếp để dễ tìm
+T|📚|Sắp xếp đồ vật gọn gàng giúp tìm nhanh hơn.|D|Đồ để đúng chỗ thì dễ tìm.
+M|👕|Cách nào giúp em tìm tất nhanh nhất?|Để tất vào một ngăn riêng|Vứt tất khắp nhà|Để lẫn với sách|Giấu dưới gầm giường|Phân loại đồ theo nhóm giúp tìm nhanh.
+M|📚|Trên giá có sách Toán, sách Tiếng Việt, truyện tranh. Nên sắp xếp thế nào?|Theo từng loại sách|Để lộn xộn|Để xuống sàn|Cất vào tủ lạnh|Xếp theo loại giúp tìm đúng sách.
+G|🔗|Nối đồ vật với nơi cất phù hợp|Quyển vở=Cặp sách;Quần áo=Tủ quần áo;Bát đũa=Chạn bát
+O|📖|Sắp xếp các số trang từ nhỏ đến lớn|Trang 3>Trang 8>Trang 12>Trang 20|Sắp theo thứ tự giúp tra cứu nhanh.
+
+#8|1|3|Sơ đồ hình cây
+M|🌳|Sơ đồ hình cây giúp em|Tổ chức thông tin rõ ràng|Trồng cây|Vẽ tranh phong cảnh|Đếm lá|Sơ đồ hình cây chia thông tin thành các nhánh.
+M|💽|Trong máy tính, thông tin được lưu trong|Tệp và thư mục|Ngăn kéo gỗ|Hộp bút|Bàn phím|Tệp chứa thông tin, thư mục chứa tệp.
+T|📁|Một thư mục có thể chứa thư mục con và tệp.|D|Nhờ vậy ta sắp xếp được nhiều tầng.
+T|📄|Một tệp có thể chứa được thư mục bên trong.|S|Chỉ thư mục mới chứa được thư mục và tệp.
+G|🔗|Nối tên với loại phù hợp|Ổ đĩa D:=Nơi lớn nhất chứa thư mục;Thư mục Lớp 3=Nơi chứa các tệp;bai_tho.docx=Một tệp văn bản
+
+#9|1|3|Thực hành với tệp và thư mục
+M|📁|Biểu tượng thư mục thường có màu gì trong Windows?|Màu vàng|Màu đen|Màu đỏ|Màu tím|Thư mục thường là hình cặp giấy màu vàng.
+M|🖱️|Để mở một thư mục, em thường|Nháy đúp chuột vào thư mục|Rút dây điện|Gõ phím cách|Tắt màn hình|Nháy đúp chuột để mở.
+O|🆕|Sắp xếp các bước tạo thư mục mới|Nháy nút phải chuột vào chỗ trống>Chọn New>Chọn Folder>Gõ tên rồi nhấn Enter|Đặt tên dễ nhớ để tìm lại nhanh.
+T|🗑️|Em có thể tuỳ ý xoá thư mục của người khác.|S|Không được xoá dữ liệu khi chưa được phép.
+M|✏️|Muốn đổi tên thư mục, em chọn lệnh|Rename|Delete|Copy|Print|Rename nghĩa là đổi tên.
+
+#10|2|4|Bảo vệ thông tin khi dùng máy tính
+T|🔒|Em nên giữ bí mật mật khẩu của mình.|D|Lộ mật khẩu, người khác có thể lấy thông tin của em.
+T|🏠|Em có thể cho người lạ trên mạng biết địa chỉ nhà.|S|Địa chỉ nhà là thông tin cá nhân cần giữ kín.
+M|👤|Đâu là thông tin cá nhân cần bảo vệ?|Số điện thoại của gia đình|Màu của bầu trời|Tên một loài hoa|Bảng cửu chương|Số điện thoại giúp người khác liên lạc được với gia đình em.
+M|📩|Người lạ trên mạng xin ảnh của em. Em nên|Từ chối và báo người lớn|Gửi ngay|Gửi nhiều ảnh|Hẹn gặp họ|Luôn báo cho người lớn tin cậy.
+G|🔗|Nối tình huống với việc nên làm|Dùng xong máy ở quán=Đăng xuất tài khoản;Người lạ hỏi mật khẩu=Không trả lời;Thấy nội dung đáng sợ=Tắt đi và báo bố mẹ
+
+#11|2|5|Bài trình chiếu của em
+M|📽️|Phần mềm nào dùng để tạo bài trình chiếu?|PowerPoint|Paint|Calculator|Notepad|PowerPoint giúp tạo các trang chiếu.
+M|▶️|Phím nào bắt đầu trình chiếu từ trang đầu?|F5|F1|Delete|Caps Lock|Nhấn F5 để trình chiếu.
+M|⏹️|Phím nào dùng để thoát khỏi trình chiếu?|Esc|Enter|Shift|Phím cách|Esc giúp em quay về màn hình soạn thảo.
+T|🖼️|Trang chiếu có thể có cả chữ và hình ảnh.|D|Hình ảnh làm bài trình chiếu sinh động.
+O|🔢|Sắp xếp các bước làm bài trình chiếu|Mở PowerPoint>Gõ tiêu đề>Thêm nội dung>Lưu bài>Trình chiếu|Nhớ lưu bài trước khi trình chiếu.
+
+#12|2|5|Tìm hiểu về thế giới tự nhiên
+M|🦁|Em muốn xem video về loài sư tử. Công cụ phù hợp là|Phần mềm xem video trên máy tính|Máy tính cầm tay|Bàn phím không|Cái quạt|Máy tính giúp em khám phá tự nhiên qua video.
+M|🪐|Phần mềm Solar System giúp em tìm hiểu về|Hệ Mặt Trời|Cách nấu ăn|Luật giao thông|Môn bóng đá|Solar System mô phỏng Mặt Trời và các hành tinh.
+T|🌍|Trái Đất quay quanh Mặt Trời.|D|Phần mềm mô phỏng cho em thấy điều này.
+T|📺|Xem video liên tục nhiều giờ là tốt cho mắt.|S|Cứ khoảng 20 đến 30 phút em nên cho mắt nghỉ.
+G|🔗|Nối con vật với nơi sống|Cá=Dưới nước;Chim=Tổ trên cây;Giun=Trong đất
+
+#13|2|5|Luyện tập sử dụng chuột
+M|🖱️|Khi cầm chuột, ngón trỏ đặt ở|Nút trái|Nút phải|Đáy chuột|Dây chuột|Ngón trỏ đặt nút trái, ngón giữa đặt nút phải.
+M|📜|Nút cuộn chuột dùng để|Cuộn trang lên xuống|Tắt máy|Gõ chữ|In bài|Lăn nút cuộn để xem phần trên, phần dưới.
+T|✋|Nên bấm chuột thật mạnh để máy chạy nhanh hơn.|S|Bấm nhẹ là đủ, bấm mạnh làm hỏng chuột.
+G|🖐️|Nối ngón tay với vị trí trên chuột|Ngón trỏ=Nút trái;Ngón giữa=Nút phải;Ngón cái=Cạnh trái chuột
+O|🧩|Sắp xếp thao tác kéo thả một hình|Đưa con trỏ vào hình>Nhấn giữ nút trái>Di chuyển chuột>Thả nút chuột|Giữ nút trái trong khi kéo.
+
+#14|2|6|Em thực hiện công việc như thế nào
+M|🪥|Bước đầu tiên khi đánh răng là|Lấy kem lên bàn chải|Súc miệng lần cuối|Cất bàn chải|Lau miệng|Công việc được chia thành các bước theo thứ tự.
+T|🧩|Một công việc lớn có thể chia thành nhiều việc nhỏ.|D|Chia nhỏ giúp công việc dễ làm hơn.
+O|🍚|Sắp xếp các bước nấu cơm|Vo gạo>Cho nước vào nồi>Cắm điện, bật nồi>Xới cơm ra bát|Làm sai thứ tự thì cơm không chín.
+O|🧼|Sắp xếp các bước rửa tay|Làm ướt tay>Xoa xà phòng>Rửa sạch bằng nước>Lau khô tay|Rửa tay đúng cách giúp phòng bệnh.
+M|🌱|Việc "trồng cây" nên được chia thành|Đào hố, đặt cây, lấp đất, tưới nước|Chỉ tưới nước|Chỉ ngắm cây|Hái quả|Nêu đủ các việc nhỏ theo đúng thứ tự.
+
+#15|2|6|Công việc được thực hiện theo điều kiện
+M|☂️|"Nếu trời mưa thì em mang ô". Điều kiện là|Trời mưa|Mang ô|Em|Đi học|Điều kiện đứng sau chữ "Nếu".
+M|🌙|"Nếu trời tối thì bật đèn". Việc cần làm là|Bật đèn|Trời tối|Tắt đèn|Đi ngủ|Việc làm đứng sau chữ "thì".
+T|✅|Khi điều kiện đúng thì công việc được thực hiện.|D|Đây là cách nói "Nếu... thì...".
+G|🔗|Nối điều kiện với việc làm|Nếu đói=thì ăn cơm;Nếu khát=thì uống nước;Nếu buồn ngủ=thì đi ngủ
+T|🌞|"Nếu trời nắng thì đội mũ": trời không nắng thì nhất định phải đội mũ.|S|Điều kiện không đúng thì không bắt buộc làm việc đó.
+
+#16|2|6|Công việc của em và sự trợ giúp của máy tính
+M|🎨|Máy tính giúp em vẽ tranh bằng phần mềm nào?|Paint|Word|Calculator|Trình duyệt|Paint là phần mềm vẽ đơn giản.
+M|🧮|Muốn tính nhanh 125 × 8 trên máy tính, em dùng|Calculator|Paint|PowerPoint|Loa|Calculator là phần mềm máy tính bỏ túi.
+T|🧹|Máy tính có thể thay em làm mọi việc.|S|Máy tính chỉ trợ giúp một số việc.
+G|🔗|Nối công việc với phần mềm|Vẽ tranh=Paint;Tính toán=Calculator;Làm trang chiếu=PowerPoint
+T|🤝|Máy tính giúp em học tập và giải trí.|D|Dùng đúng cách và đúng giờ thì rất có ích.

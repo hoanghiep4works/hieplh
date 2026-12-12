@@ -1,0 +1,133 @@
+# NGÂN HÀNG CÂU HỎI TIN HỌC LỚP 5 (cách ghi: xem README.md)
+@1|Máy tính và em
+@2|Mạng máy tính và Internet
+@3|Tổ chức lưu trữ, tìm kiếm thông tin
+@4|Đạo đức, pháp luật và văn hoá số
+@5|Ứng dụng tin học
+@6|Giải quyết vấn đề với máy tính
+
+#1|1|1|Em có thể làm gì với máy tính
+M|🎓|Việc nào máy tính giúp em học tập?|Học trực tuyến|Quét lớp|Đá bóng|Trồng rau|Máy tính hỗ trợ học tập, giải trí, liên lạc.
+M|🎨|Muốn vẽ một tấm thiệp, em dùng|Phần mềm đồ hoạ|Phần mềm tính toán|Trình duyệt|Phần mềm diệt virus|Phần mềm đồ hoạ để vẽ và trang trí.
+G|🔗|Nối việc cần làm với phần mềm|Soạn đơn=Word;Thuyết trình=PowerPoint;Lập trình trò chơi=Scratch;Tìm thông tin=Trình duyệt
+T|⏰|Dùng máy tính quá lâu có thể hại mắt và cột sống.|D|Em nên nghỉ giữa giờ và vận động.
+T|🤖|Máy tính tự làm được mọi việc mà không cần con người.|S|Con người điều khiển máy tính bằng lệnh.
+
+#2|1|2|Tìm kiếm thông tin trên website
+M|🔎|Ô tìm kiếm trên website dùng để|Gõ từ khoá cần tìm|Vẽ hình|Tắt trang|Đổi mật khẩu máy|Nhiều trang web có ô tìm kiếm riêng.
+M|🔑|Muốn tìm bài về "rừng ngập mặn", từ khoá tốt nhất là|rừng ngập mặn|rừng|bài|cho em hỏi một chút|Từ khoá đủ ý cho kết quả sát hơn.
+O|🧭|Sắp xếp các bước tìm bài viết trên một website|Truy cập website>Gõ từ khoá vào ô tìm kiếm>Nhấn Enter>Mở bài phù hợp|Đọc tiêu đề trước khi mở.
+M|📂|Các mục như "Khoa học", "Thể thao" trên website giúp em|Tìm thông tin theo chủ đề|Gõ chữ nhanh hơn|Tắt máy|In tiền|Danh mục phân loại bài viết.
+T|✅|Nên ưu tiên thông tin từ website đáng tin cậy.|D|Ví dụ trang của nhà trường, cơ quan nhà nước.
+
+#3|1|3|Tìm kiếm thông tin trong giải quyết vấn đề
+O|💡|Sắp xếp các bước giải quyết vấn đề bằng thông tin|Xác định vấn đề>Tìm kiếm thông tin>Chọn lọc thông tin>Giải quyết vấn đề|Biết rõ cần gì thì tìm mới đúng.
+T|🧺|Cần chọn lọc thông tin sau khi tìm được.|D|Không phải thông tin nào cũng đúng và cần thiết.
+M|🧳|Lớp em đi dã ngoại ngày mai. Thông tin nào cần tìm nhất?|Dự báo thời tiết|Giá một chiếc ô tô|Lịch sử chữ viết|Tên các hành tinh|Thời tiết giúp chuẩn bị trang phục, đồ dùng.
+M|⚖️|Hai trang web nói khác nhau về một điều. Em nên|Đối chiếu thêm nguồn đáng tin và hỏi thầy cô|Tin trang đẹp hơn|Chọn đại|Tin cả hai|Kiểm tra nhiều nguồn giúp tránh sai.
+T|📅|Thông tin cũ có thể không còn đúng ở hiện tại.|D|Em nên chú ý ngày đăng.
+
+#4|1|3|Cây thư mục
+M|🌳|Cây thư mục cho em biết|Cách các thư mục và tệp được sắp xếp|Giá máy tính|Tốc độ mạng|Màu màn hình|Cây thư mục thể hiện quan hệ cha, con.
+T|📁|Thư mục nằm trong thư mục khác gọi là thư mục con.|D|Thư mục bên ngoài là thư mục mẹ.
+M|🛣️|Đường dẫn D:\Lop5\Toan cho biết thư mục Toan nằm trong|Thư mục Lop5|Ổ đĩa C:|Thùng rác|Thư mục Van|Đọc đường dẫn từ trái sang phải.
+O|🗂️|Sắp xếp từ ngoài vào trong|Ổ đĩa D:>Thư mục HocTap>Thư mục TinHoc>Tệp bai1.docx|Đi từ ổ đĩa vào đến tệp.
+G|🔗|Nối phần mở rộng với loại tệp|.docx=Văn bản;.pptx=Trình chiếu;.jpg=Hình ảnh;.mp3=Âm thanh
+
+#5|1|4|Bản quyền nội dung thông tin
+M|©️|Ai là người có quyền với một bức tranh do bạn Lan vẽ?|Bạn Lan|Ai nhìn thấy trước|Người in tranh|Không ai cả|Người tạo ra sản phẩm là tác giả.
+T|📸|Được tự ý đăng ảnh của bạn lên mạng mà không cần hỏi.|S|Cần được bạn đồng ý.
+T|✍️|Khi dùng tranh, bài viết của người khác, em nên xin phép và ghi rõ nguồn.|D|Đó là tôn trọng bản quyền.
+M|💽|Hành vi nào vi phạm bản quyền?|Sao chép phần mềm lậu để dùng|Tự vẽ tranh|Tự viết truyện|Hát bài mình sáng tác|Sao chép không phép là vi phạm.
+G|🔗|Nối việc làm với nhận xét|Xin phép tác giả=Nên làm;Lấy bài người khác ghi tên mình=Không nên làm
+
+#6|1|5|Định dạng kí tự và bố trí hình ảnh
+G|🔤|Nối lệnh định dạng với tác dụng|Bold=In đậm;Italic=In nghiêng;Underline=Gạch chân;Font=Chọn phông chữ
+M|🖼️|Để chèn hình vào văn bản Word, em chọn|Insert rồi Pictures|File rồi Close|View rồi Zoom|Review rồi Spelling|Thẻ Insert dùng để chèn đối tượng.
+M|📐|Muốn chữ bao quanh hình ảnh, em dùng lệnh|Wrap Text|Font Size|Save As|New|Wrap Text chọn cách chữ bao quanh ảnh.
+T|↔️|Có thể kéo nút ở góc hình để thay đổi kích thước.|D|Kéo ở góc giúp hình không bị méo.
+O|🔢|Sắp xếp các bước in đậm tiêu đề|Chọn tiêu đề>Mở thẻ Home>Nháy nút B|Chọn chữ trước khi định dạng.
+
+#7|1|5|Thực hành soạn thảo văn bản
+M|↔️|Phím tắt căn giữa đoạn văn là|Ctrl + E|Ctrl + L|Ctrl + R|Ctrl + J|E căn giữa trong Word.
+G|📏|Nối phím tắt với kiểu căn lề|Ctrl + L=Căn trái;Ctrl + E=Căn giữa;Ctrl + R=Căn phải;Ctrl + J=Căn đều hai bên
+T|🔤|Sau dấu chấm, dấu phẩy nên gõ một dấu cách.|D|Dấu câu đứng sát chữ trước, cách chữ sau.
+M|📋|Muốn chép lại một câu nhiều lần cho nhanh, em dùng|Copy và Paste|Delete|Shut down|Zoom|Sao chép rồi dán giúp tiết kiệm thời gian.
+O|📰|Sắp xếp các bước làm một tờ báo tường trên Word|Gõ nội dung>Định dạng chữ>Chèn hình minh hoạ>Kiểm tra và lưu bài|Làm nội dung trước, trang trí sau.
+
+#8A|1|5|Làm quen với phần mềm đồ hoạ
+M|🖌️|Đâu là phần mềm đồ hoạ?|Paint|Word|Calculator|Excel|Paint giúp vẽ và tô màu.
+G|🎨|Nối công cụ Paint với công dụng|Bút chì=Vẽ tự do;Thùng sơn=Tô màu vùng kín;Cục tẩy=Xoá nét vẽ;Chữ A=Viết chữ
+T|🪣|Tô màu vào hình chưa khép kín, màu có thể tràn ra ngoài.|D|Hãy vẽ kín hình trước khi tô.
+M|↩️|Vẽ sai một nét, cách sửa nhanh nhất là|Ctrl + Z|Tắt máy|Xoá cả tệp|Nhấn F5|Hoàn tác bỏ nét vừa vẽ.
+O|🏠|Sắp xếp các bước vẽ ngôi nhà và tô màu|Vẽ thân nhà>Vẽ mái nhà>Vẽ cửa>Tô màu>Lưu tranh|Vẽ xong khung rồi mới tô.
+
+#8B|1|5|Làm sản phẩm thủ công theo video
+M|🎬|Video hướng dẫn giúp em|Quan sát từng bước để làm theo|Tự làm xong sản phẩm|Thay thế kéo dán|Không cần chuẩn bị|Em xem và làm theo từng bước.
+T|⏸️|Em có thể tạm dừng video để làm kịp.|D|Cũng có thể tua lại để xem kĩ.
+O|✂️|Sắp xếp các bước làm đồ thủ công theo video|Tìm video phù hợp>Chuẩn bị vật liệu>Xem và làm từng bước>Hoàn thiện, trang trí|Chuẩn bị đủ đồ trước khi làm.
+T|🔪|Em có thể tự dùng dao sắc mà không cần người lớn.|S|Dụng cụ sắc nhọn cần người lớn giúp.
+M|⏪|Muốn xem lại bước vừa làm, em|Kéo thanh thời gian lùi lại|Tắt video|Xoá video|Mở nhạc|Thanh thời gian giúp tua video.
+
+#9A|2|5|Dùng phần mềm đồ hoạ tạo sản phẩm số
+M|💌|Sản phẩm nào có thể tạo bằng phần mềm đồ hoạ?|Thiệp chúc mừng|Nồi cơm|Đôi giày|Chiếc ghế gỗ|Thiệp là một sản phẩm số dễ làm.
+O|🎉|Sắp xếp các bước làm thiệp|Chọn ý tưởng>Vẽ hoặc chèn hình>Thêm lời chúc>Lưu và chia sẻ|Ý tưởng trước, chia sẻ sau cùng.
+T|🖼️|Sản phẩm số có thể lưu thành tệp ảnh.|D|Ví dụ tệp .png hoặc .jpg.
+M|💾|Muốn lưu tranh thành tệp mới với tên khác, chọn|Save As|Print|Undo|Select|Save As là lưu thành.
+G|🧰|Nối lệnh Paint với tác dụng|Select=Chọn vùng;Resize=Đổi kích thước;Rotate=Xoay hình
+
+#9B|2|5|Thực hành tạo đồ dùng theo video
+M|🧴|Đồ dùng nào có thể làm từ chai nhựa đã qua sử dụng?|Ống đựng bút|Máy tính|Bóng đèn|Pin|Tái chế giúp bảo vệ môi trường.
+T|♻️|Tận dụng vật liệu cũ để làm đồ dùng là việc tốt.|D|Giảm rác thải ra môi trường.
+M|🔎|Từ khoá phù hợp để tìm video làm hộp bút là|cách làm hộp bút giấy|video|hay quá|abc|Từ khoá nêu rõ việc cần làm.
+O|🖍️|Sắp xếp các bước làm ống đựng bút từ lõi giấy|Chuẩn bị lõi giấy và giấy màu>Dán giấy màu quanh lõi>Dán đáy>Trang trí|Làm theo đúng thứ tự trong video.
+T|📵|Khi xem video, gặp quảng cáo lạ em cứ bấm vào.|S|Quảng cáo lạ có thể dẫn đến trang không an toàn.
+
+#10|2|6|Cấu trúc tuần tự
+M|⬇️|Trong cấu trúc tuần tự, các lệnh được thực hiện|Lần lượt từ trên xuống dưới|Ngẫu nhiên|Từ dưới lên|Cùng một lúc|Lệnh trước xong rồi đến lệnh sau.
+T|🔀|Đổi thứ tự các lệnh có thể làm kết quả thay đổi.|D|Thứ tự lệnh rất quan trọng.
+O|🐱|Sắp xếp để mèo về giữa sân khấu, chào rồi đi|Khi bấm vào cờ xanh>đi tới x: 0 y: 0>nói Chào bạn! trong 2 giây>di chuyển 100 bước|Đặt vị trí, chào, rồi di chuyển.
+O|🍳|Sắp xếp các bước rán trứng|Đập trứng vào bát>Đánh trứng>Đổ vào chảo nóng>Lấy trứng ra đĩa|Đây là công việc tuần tự.
+M|🏁|Khối thường đặt đầu chương trình Scratch là|Khi bấm vào cờ xanh|lặp lại 10|ẩn|đợi 1 giây|Đó là khối sự kiện bắt đầu chương trình.
+
+#11|2|6|Cấu trúc lặp
+M|🔁|Khối "lặp lại 4" sẽ thực hiện các lệnh bên trong|4 lần|1 lần|40 lần|Mãi mãi|Số trong khối là số lần lặp.
+M|⬛|Để vẽ hình vuông, ta lặp mấy lần "đi thẳng rồi quay 90 độ"?|4|3|5|6|Hình vuông có 4 cạnh.
+M|♾️|Khối "liên tục" (forever) dùng để|Lặp mãi đến khi dừng chương trình|Lặp đúng 2 lần|Kết thúc ngay|Ẩn nhân vật|Nhấn nút đỏ để dừng.
+T|📦|Dùng vòng lặp giúp chương trình ngắn gọn hơn.|D|Không phải ghép nhiều khối giống nhau.
+O|⬛|Sắp xếp chương trình vẽ hình vuông|Khi bấm vào cờ xanh>đặt bút>lặp lại 4>di chuyển 100 bước (trong vòng lặp)>xoay 90 độ (trong vòng lặp)|Đặt bút trước rồi mới vẽ.
+
+#12|2|6|Thực hành sử dụng lệnh lặp
+M|🔺|Vẽ tam giác đều, mỗi lần nhân vật cần quay|120 độ|90 độ|60 độ|180 độ|360 chia 3 bằng 120.
+M|🧮|"lặp lại 3" chứa "di chuyển 10 bước". Tổng số bước là|30|10|13|3|10 nhân 3 bằng 30.
+M|⬡|Để vẽ hình lục giác đều cần lặp|6 lần|4 lần|5 lần|8 lần|Lục giác có 6 cạnh.
+T|🌀|Trong một vòng lặp có thể đặt nhiều khối lệnh.|D|Tất cả đều được lặp lại.
+G|📐|Nối hình với góc quay mỗi lần|Tam giác đều=120 độ;Hình vuông=90 độ;Lục giác đều=60 độ
+
+#13|2|6|Cấu trúc rẽ nhánh
+M|🔀|Khối lệnh thể hiện rẽ nhánh là|nếu... thì...|lặp lại 10|di chuyển 10 bước|phát âm thanh|Rẽ nhánh làm việc theo điều kiện.
+T|✅|Trong "nếu... thì...", lệnh bên trong chỉ chạy khi điều kiện đúng.|D|Điều kiện sai thì bỏ qua.
+M|🌡️|"Nếu điểm >= 5 thì nói Đạt, nếu không thì nói Cố lên". Điểm = 3, nhân vật nói|Cố lên|Đạt|Không nói gì|Cả hai câu|3 nhỏ hơn 5 nên chạy nhánh "nếu không".
+G|🔗|Nối cách nói với dạng rẽ nhánh|Nếu mưa thì mang ô=Dạng thiếu;Nếu mưa thì ở nhà, không thì đi chơi=Dạng đủ
+O|🧱|Sắp xếp chương trình bật lại khi chạm cạnh|Khi bấm vào cờ xanh>liên tục>di chuyển 10 bước>nếu chạm cạnh thì quay lại|Kiểm tra điều kiện ở mỗi vòng lặp.
+
+#14|2|6|Sử dụng biến trong chương trình
+M|📦|Biến trong chương trình dùng để|Lưu giá trị có thể thay đổi|Vẽ phông nền|Tắt máy|Đổi tên tệp|Biến giống chiếc hộp có tên, chứa giá trị.
+M|🎯|Trò chơi cần đếm điểm, em nên tạo|Biến Điểm|Phông nền Điểm|Âm thanh Điểm|Nhân vật Điểm|Biến lưu được số điểm.
+M|➕|Điểm đang là 5, chạy "thay đổi Điểm một lượng 2" thì Điểm bằng|7|2|5|52|5 cộng 2 bằng 7.
+T|🔄|"đặt Điểm thành 0" thường dùng khi bắt đầu trò chơi.|D|Để đếm lại từ đầu.
+G|🔗|Nối khối lệnh với tác dụng|đặt Điểm thành 10=Gán giá trị 10;thay đổi Điểm một lượng 1=Tăng thêm 1;ẩn biến Điểm=Không hiện trên sân khấu
+
+#15|2|6|Sử dụng biểu thức trong chương trình
+M|✖️|Trong Scratch, dấu nhân được viết là|*|x|.|:|Máy tính dùng dấu * để nhân.
+M|➗|Trong Scratch, dấu chia được viết là|/|:|÷|-|Dấu / là phép chia.
+M|🧮|Biểu thức 3 + 4 * 2 có giá trị là|11|14|9|24|Nhân trước, cộng sau.
+G|🔢|Nối biểu thức với kết quả|10 - 4=6;3 * 5=15;20 / 4=5
+T|📐|Với a = 4, b = 2, biểu thức a * b có giá trị 8.|D|4 nhân 2 bằng 8.
+
+#16|2|6|Từ kịch bản đến chương trình
+O|🎬|Sắp xếp các bước làm chương trình từ ý tưởng|Viết kịch bản>Chọn nhân vật, phông nền>Ghép khối lệnh>Chạy thử>Sửa và hoàn thiện|Kịch bản là kế hoạch cho chương trình.
+M|📝|Kịch bản cho biết|Nhân vật nào làm gì, theo thứ tự nào|Giá máy tính|Mật khẩu mạng|Cỡ màn hình|Kịch bản mô tả câu chuyện hoặc trò chơi.
+T|🐞|Chương trình chạy sai kịch bản thì cần tìm và sửa lỗi.|D|Kiểm tra từng khối lệnh.
+M|📨|Để một nhân vật báo cho nhân vật khác bắt đầu, dùng|Phát tin nhắn|Đổi cỡ|Đặt bút|Ẩn biến|Gửi và nhận tin nhắn giúp phối hợp.
+T|🧪|Chỉ cần chạy thử một lần là chắc chắn không còn lỗi.|S|Nên thử nhiều trường hợp khác nhau.

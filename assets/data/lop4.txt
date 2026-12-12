@@ -1,0 +1,126 @@
+# NGÂN HÀNG CÂU HỎI TIN HỌC LỚP 4 (cách ghi: xem README.md)
+@1|Máy tính và em
+@2|Mạng máy tính và Internet
+@3|Tổ chức lưu trữ, tìm kiếm thông tin
+@4|Đạo đức, pháp luật và văn hoá số
+@5|Ứng dụng tin học
+@6|Giải quyết vấn đề với máy tính
+
+#1|1|1|Phần cứng và phần mềm máy tính
+M|🔧|Đâu là phần cứng?|Bàn phím|Phần mềm Paint|Hệ điều hành Windows|Trò chơi luyện gõ|Phần cứng là thiết bị em có thể chạm vào.
+M|💿|Đâu là phần mềm?|PowerPoint|Màn hình|Con chuột|Loa|Phần mềm là các chương trình chạy trên máy tính.
+T|⚙️|Phần cứng và phần mềm cần có nhau để máy tính làm việc.|D|Thiếu một trong hai thì máy tính không giúp được em.
+G|🔗|Nối tên với loại|Chuột=Thiết bị vào;Màn hình=Thiết bị ra;Word=Phần mềm ứng dụng;Windows=Hệ điều hành
+T|🔌|Rút điện đột ngột khi máy đang chạy có thể làm hỏng phần cứng, phần mềm.|D|Em nên tắt máy đúng cách.
+
+#2|1|1|Gõ bàn phím đúng cách
+M|⇧|Phím nào giữ cùng chữ cái để gõ chữ in hoa?|Shift|Enter|Esc|Tab|Giữ Shift rồi gõ chữ sẽ được chữ hoa.
+M|⌫|Phím Backspace dùng để|Xoá kí tự bên trái con trỏ|Xuống dòng|Tắt máy|Chuyển trang|Backspace xoá lùi về phía trước con trỏ.
+M|↵|Phím Enter trong soạn thảo dùng để|Xuống dòng mới|Xoá chữ|Viết hoa|Phóng to|Enter bắt đầu một dòng mới.
+G|🔗|Nối phím với chức năng|Caps Lock=Bật/tắt chữ hoa;Delete=Xoá bên phải con trỏ;Space=Gõ dấu cách
+T|🖐️|Gõ đúng cách là dùng cả mười ngón tay.|D|Mỗi ngón phụ trách một số phím nhất định.
+
+#3|1|2|Thông tin trên trang web
+M|🌐|Trên trang web có thể có những loại thông tin nào?|Văn bản, hình ảnh, âm thanh, video|Chỉ có chữ|Chỉ có hình|Chỉ có số|Trang web chứa nhiều dạng thông tin.
+M|🔗|Phần nào trên trang web khi nháy chuột sẽ mở trang khác?|Liên kết|Đoạn trắng|Lề trang|Dấu chấm|Liên kết thường làm con trỏ thành hình bàn tay.
+T|👆|Khi trỏ vào liên kết, con trỏ chuột thường đổi thành hình bàn tay.|D|Đó là dấu hiệu nhận biết liên kết.
+T|✅|Thông tin nào trên trang web cũng chính xác.|S|Em cần chọn nguồn đáng tin và hỏi người lớn.
+G|🔗|Nối thông tin với dạng của nó|Bài thơ=Văn bản;Ảnh Vịnh Hạ Long=Hình ảnh;Bài hát=Âm thanh;Phim hoạt hình=Video
+
+#4|1|3|Tìm kiếm thông tin trên Internet
+M|🔎|Đâu là máy tìm kiếm?|Google|Paint|Word|Calculator|Máy tìm kiếm giúp tìm thông tin theo từ khoá.
+M|🔑|Để tìm ảnh hoa sen, từ khoá phù hợp nhất là|hoa sen|abc|hôm nay|máy tính|Từ khoá nên ngắn gọn và đúng điều cần tìm.
+O|🧭|Sắp xếp các bước tìm kiếm thông tin|Mở trình duyệt>Mở máy tìm kiếm>Gõ từ khoá>Nhấn Enter>Chọn kết quả phù hợp|Đọc kĩ trước khi chọn kết quả.
+T|📢|Kết quả đầu tiên luôn là kết quả đúng nhất.|S|Kết quả đầu có thể là quảng cáo.
+T|🛡️|Khi tìm thấy nội dung không phù hợp, em nên đóng lại và báo người lớn.|D|Đó là cách tự bảo vệ mình.
+
+#5|1|3|Thao tác với tệp và thư mục
+G|⌨️|Nối phím tắt với chức năng|Ctrl + C=Sao chép;Ctrl + V=Dán;Ctrl + X=Cắt (di chuyển);Ctrl + Z=Hoàn tác
+O|📄|Sắp xếp các bước sao chép một tệp sang thư mục khác|Chọn tệp>Nhấn Ctrl + C>Mở thư mục đích>Nhấn Ctrl + V|Sao chép thì tệp gốc vẫn còn.
+M|🗑️|Tệp bị xoá trên ổ đĩa máy tính thường được chuyển vào|Recycle Bin|Desktop|Paint|Start|Từ thùng rác có thể khôi phục tệp.
+M|✂️|Muốn di chuyển tệp, em dùng cặp lệnh|Cut và Paste|Copy và Delete|Rename và Print|New và Open|Cut rồi Paste làm tệp chuyển sang chỗ mới.
+T|📁|Trong cùng một thư mục có thể đặt hai tệp trùng tên và trùng loại.|S|Máy tính không cho phép trùng tên như vậy.
+
+#6|1|4|Sử dụng phần mềm khi được phép
+T|🆓|Có phần mềm miễn phí và phần mềm phải trả tiền.|D|Phần mềm trả tiền cần mua mới được dùng.
+T|🏴‍☠️|Dùng phần mềm bẻ khoá là việc làm đúng.|S|Đó là vi phạm bản quyền.
+M|📜|Muốn dùng phần mềm trả phí, em cần|Mua và được cấp phép|Lấy trộm mật khẩu|Sao chép lậu|Dùng bẻ khoá|Sử dụng khi được phép là tôn trọng tác giả.
+M|📲|Muốn cài trò chơi trên máy của bố, em nên|Xin phép bố trước|Cài lén|Cài thật nhiều|Xoá tệp của bố|Cần được người lớn đồng ý.
+T|⚠️|Phần mềm tải từ trang lạ có thể chứa virus.|D|Chỉ tải từ nguồn tin cậy và có người lớn hướng dẫn.
+
+#7|1|5|Tạo bài trình chiếu
+M|➕|Lệnh nào thêm một trang chiếu mới?|New Slide|Save|Print|Close|New Slide nằm trên thẻ Home.
+M|🖼️|Để chèn ảnh từ máy tính, em chọn thẻ|Insert|Review|View|File Close|Thẻ Insert chứa lệnh Pictures.
+M|💾|Phím tắt để lưu bài là|Ctrl + S|Ctrl + P|Ctrl + N|Ctrl + X|S là Save, nghĩa là lưu.
+O|🔢|Sắp xếp các bước chèn ảnh vào trang chiếu|Chọn trang chiếu>Chọn thẻ Insert>Chọn Pictures>Chọn ảnh rồi nhấn Insert|Chọn đúng trang trước khi chèn.
+T|📌|Trang chiếu đầu tiên thường ghi tiêu đề bài trình chiếu.|D|Người xem biết ngay chủ đề.
+
+#8|1|5|Định dạng văn bản trên trang chiếu
+G|🔤|Nối nút lệnh với chức năng|B=Chữ đậm;I=Chữ nghiêng;U=Gạch chân
+M|🎨|Lệnh Font Color dùng để|Đổi màu chữ|Đổi màu nền máy|Xoá chữ|In bài|Font Color là màu chữ.
+M|🔠|Lệnh Font Size dùng để|Đổi cỡ chữ|Đổi tên tệp|Chèn ảnh|Tạo trang mới|Số càng lớn thì chữ càng to.
+T|👓|Nên chọn màu chữ tương phản với màu nền để dễ đọc.|D|Ví dụ chữ đen trên nền trắng.
+O|✏️|Sắp xếp các bước tô đỏ tiêu đề|Chọn phần chữ tiêu đề>Mở Font Color>Chọn màu đỏ|Phải chọn chữ trước rồi mới định dạng.
+
+#9|1|5|Hiệu ứng chuyển trang
+M|✨|Hiệu ứng chuyển trang nằm ở thẻ nào?|Transitions|Insert|Home|Design|Transitions là chuyển tiếp giữa các trang.
+T|🎬|Hiệu ứng chuyển trang xuất hiện khi trình chiếu.|D|Khi chuyển sang trang mới, em sẽ thấy hiệu ứng.
+T|😵|Càng dùng nhiều kiểu hiệu ứng thì bài càng dễ theo dõi.|S|Quá nhiều hiệu ứng làm người xem mất tập trung.
+M|📚|Muốn mọi trang dùng cùng một hiệu ứng, em chọn|Apply To All|New Slide|Delete|Undo|Apply To All nghĩa là áp dụng cho tất cả.
+O|🔢|Sắp xếp các bước tạo hiệu ứng chuyển trang|Chọn trang chiếu>Mở thẻ Transitions>Chọn một hiệu ứng>Trình chiếu để kiểm tra|Luôn xem thử sau khi chọn.
+
+#10|2|5|Phần mềm soạn thảo văn bản
+M|📝|Phần mềm nào dùng để soạn thảo văn bản?|Word|Paint|Calculator|Scratch|Word giúp soạn thư, bài thơ, báo tường.
+M|🇻🇳|Gõ kiểu Telex, muốn có chữ "â" em gõ|aa|aw|as|ee|Telex: aa được â, aw được ă.
+G|⌨️|Nối cách gõ Telex với dấu|s=Dấu sắc;f=Dấu huyền;r=Dấu hỏi;x=Dấu ngã;j=Dấu nặng
+M|🇻🇳|Gõ kiểu Telex, chữ "đ" được gõ bằng|dd|d9|ow|uw|Nhấn d hai lần được đ.
+O|📄|Sắp xếp các bước soạn và lưu văn bản|Mở Word>Gõ nội dung>Nhấn Ctrl + S>Đặt tên tệp>Nhấn Save|Lưu bài để mở lại sau.
+
+#11|2|5|Chỉnh sửa văn bản
+G|⌨️|Nối lệnh với ý nghĩa|Copy=Sao chép;Cut=Cắt;Paste=Dán;Undo=Huỷ thao tác vừa làm
+M|🖱️|Muốn chọn một đoạn chữ, em|Kéo thả chuột qua đoạn chữ|Nhấn nút nguồn|Lăn nút cuộn|Gõ phím Esc|Chữ được chọn sẽ có nền khác màu.
+M|↩️|Lỡ tay xoá mất một câu, em nhấn|Ctrl + Z|Ctrl + P|F5|Alt + F4|Ctrl + Z giúp hoàn tác.
+O|🔁|Sắp xếp các bước chuyển một câu xuống cuối bài|Chọn câu cần chuyển>Nhấn Ctrl + X>Đặt con trỏ ở cuối bài>Nhấn Ctrl + V|Cắt ở chỗ cũ, dán vào chỗ mới.
+T|📋|Sau khi sao chép, em có thể dán nhiều lần.|D|Nội dung được giữ trong bộ nhớ tạm.
+
+#12A|2|5|Thực hành công cụ đa phương tiện
+M|🎥|Công cụ đa phương tiện có thể giúp em|Xem video, nghe âm thanh để tìm hiểu kiến thức|Quét nhà|Nấu ăn|Tưới cây|Đa phương tiện gồm chữ, hình, âm thanh, video.
+M|⏸️|Nút nào thường dùng để tạm dừng video?|Pause|Play|Save|Print|Pause nghĩa là tạm dừng.
+G|▶️|Nối biểu tượng với chức năng|▶=Phát;⏸=Tạm dừng;⏹=Dừng hẳn;🔇=Tắt tiếng
+T|🔊|Nên mở âm lượng thật to khi đeo tai nghe.|S|Âm thanh quá to làm hại tai.
+T|⏰|Xem video học tập cũng cần có thời gian nghỉ cho mắt.|D|Nghỉ ngắn giúp mắt đỡ mỏi.
+
+#12B|2|5|Phần mềm luyện gõ bàn phím
+M|⌨️|Phần mềm nào giúp luyện gõ bàn phím?|RapidTyping|Paint|Calculator|Solar System|RapidTyping có các bài luyện gõ từ dễ đến khó.
+T|🎯|Khi luyện gõ, nên ưu tiên gõ đúng rồi mới tăng tốc.|D|Gõ đúng tạo thói quen tốt.
+T|👀|Gõ thành thạo là phải luôn nhìn xuống bàn phím.|S|Người gõ giỏi nhìn vào màn hình.
+M|✋|Ngón trỏ tay trái đặt ở phím nào?|F|J|A|S|Ngón trỏ trái ở F, ngón trỏ phải ở J.
+G|🖐️|Nối ngón tay trái với phím cơ sở|Ngón út=A;Ngón áp út=S;Ngón giữa=D;Ngón trỏ=F
+
+#13|2|6|Chơi với máy tính
+M|🐱|Phần mềm lập trình bằng cách ghép khối lệnh là|Scratch|Word|Paint|PowerPoint|Scratch dùng các khối lệnh nhiều màu.
+T|🤖|Máy tính làm việc theo các lệnh mà con người đưa ra.|D|Chương trình là dãy lệnh cho máy tính.
+M|🎮|Trong Scratch, nhân vật mặc định là chú|Mèo|Chó|Thỏ|Gấu|Đó là chú mèo Scratch.
+M|🚩|Nút nào thường dùng để chạy chương trình Scratch?|Lá cờ xanh|Hình tròn đỏ|Dấu hỏi|Hình quả địa cầu|Nhấn cờ xanh để bắt đầu.
+T|⛔|Nút hình tròn đỏ dùng để dừng chương trình.|D|Nút đỏ nằm cạnh lá cờ xanh.
+
+#14|2|6|Khám phá môi trường lập trình trực quan
+G|🧱|Nối khu vực Scratch với công dụng|Sân khấu=Nơi nhân vật biểu diễn;Kho khối lệnh=Nơi lấy lệnh;Vùng lập trình=Nơi ghép lệnh
+M|➡️|Khối lệnh "di chuyển 10 bước" thuộc nhóm|Chuyển động (Motion)|Âm thanh|Hiển thị|Cảm biến|Nhóm Chuyển động giúp nhân vật đi, quay.
+M|💬|Khối "nói Xin chào!" thuộc nhóm|Hiển thị (Looks)|Chuyển động|Bút vẽ|Biến|Nhóm Hiển thị thay đổi hình dáng và lời nói.
+O|🐱|Sắp xếp các bước để mèo chào rồi đi|Khi bấm vào cờ xanh>nói Xin chào! trong 2 giây>di chuyển 50 bước|Lệnh chạy lần lượt từ trên xuống.
+T|🧲|Kéo khối lệnh lại gần nhau thì chúng có thể ghép khít vào nhau.|D|Giống như ghép đồ chơi xếp hình.
+
+#15|2|6|Tạo chương trình để diễn tả ý tưởng
+O|💡|Sắp xếp các bước tạo một chương trình|Nêu ý tưởng>Chọn nhân vật và phông nền>Ghép các khối lệnh>Chạy thử và sửa lỗi|Có ý tưởng rõ thì lập trình dễ hơn.
+M|🏞️|Phông nền trong Scratch là|Cảnh phía sau nhân vật|Tên tệp|Âm thanh|Con trỏ chuột|Phông nền làm câu chuyện sinh động.
+T|🐞|Chạy thử giúp em phát hiện lỗi trong chương trình.|D|Thấy chưa đúng thì sửa lại lệnh.
+M|⏱️|Muốn nhân vật dừng 1 giây rồi làm tiếp, dùng khối|đợi 1 giây|lặp lại|ẩn|đổi phông nền|Khối đợi nằm trong nhóm Điều khiển.
+M|🔁|Muốn lặp lại một việc 10 lần, dùng khối|lặp lại 10|nếu thì|đợi 10 giây|nói 10|Vòng lặp giúp chương trình ngắn gọn.
+
+#16|2|6|Chương trình của em
+M|💾|Sau khi làm xong chương trình Scratch, em cần|Lưu lại|Tắt máy ngay|Xoá đi|Rút điện|Lưu để mở lại và sửa sau.
+T|🤝|Chia sẻ sản phẩm và lắng nghe góp ý giúp em làm tốt hơn.|D|Góp ý lịch sự giúp cùng tiến bộ.
+O|🚩|Sắp xếp để nhân vật kêu rồi ẩn đi|Khi bấm vào cờ xanh>phát âm thanh Meo đến hết>đợi 1 giây>ẩn|Máy tính làm đúng thứ tự lệnh.
+G|🎭|Nối khối lệnh với tác dụng|ẩn=Nhân vật biến mất;hiện=Nhân vật xuất hiện;xoay 15 độ=Nhân vật quay
+T|📋|Sao chép chương trình của bạn rồi nhận là của mình là việc nên làm.|S|Cần tôn trọng công sức của người khác.
