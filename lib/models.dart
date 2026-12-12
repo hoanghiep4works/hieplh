@@ -3,6 +3,22 @@ import 'dart:math';
 /// M: trắc nghiệm, T: đúng/sai, G: nối cặp, O: sắp xếp.
 enum QType { choice, trueFalse, matching, ordering }
 
+/// Môn học. Câu hỏi nằm ở assets/data/<file><lớp>.txt
+enum Subject {
+  tinHoc('Tin học', '💻', 'lop', 'K', ''),
+  congNghe('Công nghệ', '🔧', 'cn', 'CN', 'cn_');
+
+  final String label;
+  final String icon;
+  final String file;
+
+  /// Tiền tố mã bài và khoá lưu điểm, để hai môn không lẫn tiến độ.
+  final String idPrefix;
+  final String examPrefix;
+  const Subject(
+      this.label, this.icon, this.file, this.idPrefix, this.examPrefix);
+}
+
 class Question {
   final String id;
   final QType type;
@@ -10,7 +26,7 @@ class Question {
   final String text;
   final String explain;
 
-  /// M: 4 lựa chọn, lựa chọn đầu tiên là đáp án đúng.
+  /// M: 2-4 lựa chọn, lựa chọn đầu tiên là đáp án đúng.
   /// O: các bước theo đúng thứ tự.
   final List<String> options;
   final bool truth;
@@ -40,11 +56,12 @@ class Lesson {
 }
 
 class Course {
+  final Subject subject;
   final int grade;
   final Map<int, String> topics;
   final List<Lesson> lessons;
 
-  Course(this.grade, this.topics, this.lessons);
+  Course(this.subject, this.grade, this.topics, this.lessons);
 
   List<Lesson> semester(int hk) =>
       lessons.where((l) => l.semester == hk).toList();
@@ -63,7 +80,7 @@ class Course {
 }
 
 /// Đọc file ngân hàng câu hỏi. Ném [FormatException] kèm số dòng nếu ghi sai.
-Course parseCourse(int grade, String source) {
+Course parseCourse(Subject subject, int grade, String source) {
   final topics = <int, String>{};
   final lessons = <Lesson>[];
   final lines = source.split('\n');
@@ -74,7 +91,8 @@ Course parseCourse(int grade, String source) {
     final p = line.split('|').map((s) => s.trim()).toList();
 
     Never fail(String why) =>
-        throw FormatException('lop$grade.txt dòng ${i + 1}: $why');
+        throw FormatException(
+        '${subject.file}$grade.txt dòng ${i + 1}: $why');
 
     void need(int n) {
       if (p.length != n) fail('cần $n cột, đang có ${p.length}');
@@ -91,8 +109,8 @@ Course parseCourse(int grade, String source) {
       final hk = int.parse(p[1]);
       final digits = no.replaceAll(RegExp(r'[^0-9]'), '').padLeft(2, '0');
       final suffix = no.replaceAll(RegExp(r'[0-9]'), '');
-      lessons.add(Lesson('K${grade}_HK${hk}_B$digits$suffix', no, hk,
-          int.parse(p[2]), p[3]));
+      lessons.add(Lesson('${subject.idPrefix}${grade}_HK${hk}_B$digits$suffix',
+          no, hk, int.parse(p[2]), p[3]));
       continue;
     }
     if (lessons.isEmpty) fail('câu hỏi phải nằm dưới một dòng bài học (#)');
@@ -103,14 +121,16 @@ Course parseCourse(int grade, String source) {
 
     switch (p[0]) {
       case 'M':
-        need(8);
+        if (p.length < 6 || p.length > 8) {
+          fail('trắc nghiệm cần từ 2 đến 4 đáp án và 1 giải thích');
+        }
         lesson.questions.add(Question(
             id: id,
             type: QType.choice,
             emoji: p[1],
             text: p[2],
-            options: p.sublist(3, 7),
-            explain: p[7]));
+            options: p.sublist(3, p.length - 1),
+            explain: p.last));
       case 'T':
         need(5);
         if (p[3] != 'D' && p[3] != 'S') fail('đáp án phải là D hoặc S');
@@ -148,7 +168,7 @@ Course parseCourse(int grade, String source) {
         fail('loại câu hỏi "${p[0]}" không hợp lệ');
     }
   }
-  return Course(grade, topics, lessons);
+  return Course(subject, grade, topics, lessons);
 }
 
 /// Một câu hỏi đang được làm: thứ tự hiển thị đã trộn và câu trả lời.
@@ -222,6 +242,13 @@ enum ExamKind {
   List<Lesson> lessons(Course c) {
     final all = c.semester(semester);
     return isMid ? all.sublist(0, (all.length + 1) ~/ 2) : all;
+  }
+
+  /// Số câu thực tế của đề (ít hơn chuẩn nếu ngân hàng chưa đủ câu).
+  int countFor(Course c) {
+    final available =
+        lessons(c).fold<int>(0, (sum, l) => sum + l.questions.length);
+    return available < questionCount ? available : questionCount;
   }
 
   /// Chọn ngẫu nhiên, chia đều qua các bài.

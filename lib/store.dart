@@ -15,10 +15,10 @@ class AppStore extends ChangeNotifier {
   static const _key = 'progress_v1';
 
   final SharedPreferences _prefs;
-  final Map<int, Course> courses;
+  final Map<Subject, Map<int, Course>> _courses;
   Map<String, dynamic> _data = {};
 
-  AppStore(this._prefs, this.courses) {
+  AppStore(this._prefs, this._courses) {
     final raw = _prefs.getString(_key);
     if (raw != null) {
       try {
@@ -30,12 +30,27 @@ class AppStore extends ChangeNotifier {
   }
 
   static Future<AppStore> load() async {
-    final courses = <int, Course>{};
-    for (final g in grades) {
-      courses[g] =
-          parseCourse(g, await rootBundle.loadString('assets/data/lop$g.txt'));
+    final courses = <Subject, Map<int, Course>>{};
+    for (final s in Subject.values) {
+      courses[s] = {
+        for (final g in grades)
+          g: parseCourse(
+              s, g, await rootBundle.loadString('assets/data/${s.file}$g.txt'))
+      };
     }
     return AppStore(await SharedPreferences.getInstance(), courses);
+  }
+
+  Course course(Subject s, int grade) => _courses[s]![grade]!;
+
+  /// Môn đang chọn ở màn hình chính.
+  Subject get subject =>
+      _data['subject'] == Subject.congNghe.name
+          ? Subject.congNghe
+          : Subject.tinHoc;
+  set subject(Subject s) {
+    _data['subject'] = s.name;
+    _save();
   }
 
   void _save() {
@@ -82,8 +97,8 @@ class AppStore extends ChangeNotifier {
   Set<String> get _wrong =>
       ((_data['wrong'] as List?)?.cast<String>() ?? const <String>[]).toSet();
 
-  List<Question> wrongQuestions(int grade) => _wrong
-      .map((id) => courses[grade]!.find(id))
+  List<Question> wrongQuestions(Subject s, int grade) => _wrong
+      .map((id) => course(s, grade).find(id))
       .whereType<Question>()
       .toList();
 
@@ -94,17 +109,20 @@ class AppStore extends ChangeNotifier {
     _save();
   }
 
+  static String _examKey(Subject s, int grade, ExamKind kind) =>
+      '${s.examPrefix}${grade}_${kind.name}';
+
   /// Điểm cao nhất thang 10, null nếu chưa thi.
-  double? examBest(int grade, ExamKind kind) =>
-      (_map('exams')['${grade}_${kind.name}'] as num?)?.toDouble();
+  double? examBest(Subject s, int grade, ExamKind kind) =>
+      (_map('exams')[_examKey(s, grade, kind)] as num?)?.toDouble();
 
-  int examTimes(int grade, ExamKind kind) =>
-      _map('examTimes')['${grade}_${kind.name}'] as int? ?? 0;
+  int examTimes(Subject s, int grade, ExamKind kind) =>
+      _map('examTimes')[_examKey(s, grade, kind)] as int? ?? 0;
 
-  void recordExam(int grade, ExamKind kind, double score) {
-    final k = '${grade}_${kind.name}';
-    if (score >= (examBest(grade, kind) ?? 0)) _map('exams')[k] = score;
-    _map('examTimes')[k] = examTimes(grade, kind) + 1;
+  void recordExam(Subject s, int grade, ExamKind kind, double score) {
+    final k = _examKey(s, grade, kind);
+    if (score >= (examBest(s, grade, kind) ?? 0)) _map('exams')[k] = score;
+    _map('examTimes')[k] = examTimes(s, grade, kind) + 1;
     _save();
   }
 

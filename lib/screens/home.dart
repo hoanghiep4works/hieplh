@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../models.dart';
 import '../store.dart';
 import '../widgets.dart';
 import 'grade.dart';
@@ -44,7 +45,7 @@ class HomeScreen extends StatelessWidget {
       listenable: store,
       builder: (context, _) => Scaffold(
         appBar: AppBar(
-          title: const Text('Tin Học Nhí',
+          title: const Text('Vui Học Nhí',
               style: TextStyle(fontWeight: FontWeight.w900)),
           actions: [
             IconButton(
@@ -64,6 +65,24 @@ class HomeScreen extends StatelessWidget {
               ? 'Chào em! Mình là Bít. Em học lớp mấy?'
               : 'Chào ${store.name}! Hôm nay mình cùng ôn bài nhé.'),
           const SizedBox(height: 16),
+          SegmentedButton<Subject>(
+            segments: [
+              for (final s in Subject.values)
+                ButtonSegment(
+                  value: s,
+                  label: Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 12),
+                    child: Text('${s.icon} ${s.label}',
+                        style: const TextStyle(
+                            fontSize: 18, fontWeight: FontWeight.bold)),
+                  ),
+                ),
+            ],
+            selected: {store.subject},
+            showSelectedIcon: false,
+            onSelectionChanged: (v) => store.subject = v.first,
+          ),
+          const SizedBox(height: 16),
           for (final g in grades)
             Padding(
               padding: const EdgeInsets.only(bottom: 14),
@@ -75,8 +94,10 @@ class HomeScreen extends StatelessWidget {
                   onTap: () => Navigator.push(
                       context,
                       MaterialPageRoute(
-                          builder: (_) =>
-                              GradeScreen(store: store, grade: g))),
+                          builder: (_) => GradeScreen(
+                              store: store,
+                              subject: store.subject,
+                              grade: g))),
                   child: Padding(
                     padding: const EdgeInsets.all(22),
                     child: Row(children: [

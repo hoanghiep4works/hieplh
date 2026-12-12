@@ -1,0 +1,66 @@
+# CÔNG NGHỆ LỚP 5 - theo đề cương học kì I, 2026-2027 (cách ghi: xem README.md)
+@1|Công nghệ và đời sống
+
+#1|1|1|Công nghệ trong đời sống
+M|🚲|Sản phẩm công nghệ nào đáp ứng nhu cầu đi lại?|Xe đạp|Tủ lạnh|Máy cày|Máy tính điện tử|Xe đạp giúp đi lại.
+M|🚜|Sản phẩm nào giúp nông dân tăng năng suất khi làm đất?|Máy cày|Tủ lạnh|Xe đạp|Hoa và cây cảnh|Máy cày làm đất nhanh.
+M|🏭|Sản xuất giấy không kiểm soát tốt gây hại môi trường thế nào?|Xả nước thải chứa hoá chất chưa xử lí|Làm tăng cây xanh|Làm sông trong sạch hơn|Giảm khí thải khi sấy|Nước thải hoá chất gây ô nhiễm.
+M|🧮|Dùng máy tính để tính 5234 × 10 thể hiện mặt trái nào?|Lệ thuộc công nghệ, giảm khả năng tư duy|Mất an toàn thông tin|Hạn chế giao tiếp|Ô nhiễm môi trường|Phép tính này em có thể nhẩm.
+M|👨‍👩‍👧‍👦|Cả nhà mỗi người một màn hình, không trò chuyện. Đó là mặt trái nào?|Hạn chế giao tiếp trực tiếp|Mất an toàn thông tin|Lệ thuộc máy móc trong lao động|Ô nhiễm tiếng ồn|Công nghệ có thể làm ta ít nói chuyện.
+G|🔗|Nối tình huống với mặt trái của công nghệ|Chơi điện tử nhiều giờ sai tư thế=Hại mắt, cột sống;Đăng mật khẩu, địa chỉ lên mạng=Mất an toàn thông tin;Phép tính dễ cũng bấm máy=Lệ thuộc công nghệ;Cả nhà chỉ xem điện thoại=Hạn chế giao tiếp trực tiếp
+G|✏️|Điền chỗ trống: sản phẩm công nghệ mang lại sự (1); nâng cao (2); giúp xử lí vấn đề (3)|(1)=tiện nghi;(2)=năng suất lao động;(3)=môi trường
+
+#2|1|1|Nhà sáng chế
+M|💡|Ai là nhà sáng chế ra bóng đèn sợi đốt?|Tô-mát Ê-đi-xơn|Giêm Oát|Các Ben|A-lếch-xan-đơ Gra-ham Beo|Ê-đi-xơn, năm 1879.
+M|☎️|Gra-ham Beo được cấp bằng sáng chế điện thoại năm nào?|1876|1784|1879|1886|Năm 1876.
+M|🚂|Giêm Oát nổi tiếng với phát minh nào?|Động cơ hơi nước|Ô tô chạy xăng|Bóng đèn sợi đốt|Máy tính điện tử|Động cơ hơi nước, năm 1784.
+M|🧑‍🔬|Đức tính nào KHÔNG phù hợp với nhà sáng chế?|Nóng vội, dễ nản khi gặp khó|Tò mò, ham học hỏi|Kiên trì, không ngại thất bại|Chịu khó quan sát, sáng tạo|Nhà sáng chế cần kiên trì.
+M|✏️|Bút chì thay than củi để vẽ cho thấy vai trò gì của sáng chế?|Cải tiến sản phẩm, giúp công nghệ phát triển, tiện nghi hơn|Làm giảm chất lượng bản vẽ|Làm tốn thời gian hơn|Thay thế hết các loại giấy|Sáng chế cải tiến đồ dùng.
+G|🔗|Nối nhà sáng chế với sáng chế|Giêm Oát=Động cơ hơi nước (1784);Ê-đi-xơn=Bóng đèn sợi đốt (1879);Gra-ham Beo=Điện thoại (1876);Các Ben=Ô tô chạy xăng (1886)
+G|✏️|Đức tính nhà sáng chế: (1) khoa học, chịu khó (2), (3) nhẫn nại, không sợ (4)|(1)=tò mò;(2)=quan sát;(3)=kiên trì;(4)=thất bại
+M|🏆|Vì sao các sáng chế như động cơ hơi nước, bóng đèn là bước ngoặt?|Tạo sản phẩm mới, tăng năng suất, đời sống tiện nghi hơn|Vì làm con người lao động nặng hơn|Vì chỉ dùng để trang trí|Vì làm công nghệ dừng lại|Sáng chế thay đổi đời sống.
+
+#3|1|1|Tìm hiểu thiết kế
+M|🥇|Để tạo sản phẩm công nghệ mới, cần làm gì đầu tiên?|Thiết kế|Sản xuất|Vận hành, sử dụng|Bảo dưỡng, sửa chữa|Thiết kế trước, làm sau.
+M|⌚|Vì sao đồng hồ có kiểu dáng, màu sắc, chức năng đa dạng?|Do thiết kế sáng tạo khác nhau theo nhu cầu|Do bảo dưỡng khác nhau|Do người dùng tự tháo lắp|Do lỗi dây chuyền|Thiết kế đáp ứng nhiều nhu cầu.
+G|✏️|Điền chỗ trống: tạo sản phẩm phải bắt đầu từ việc (1); thiết kế là quá trình (2), đáp ứng tốt hơn (3) của con người|(1)=thiết kế;(2)=sáng tạo;(3)=nhu cầu
+M|📐|Vì sao phải thiết kế, vẽ phác thảo trước khi làm sản phẩm?|Để rõ ý tưởng, chọn đúng vật liệu, hạn chế sai sót|Để làm lâu hơn|Để tốn thêm vật liệu|Để không ai dùng được|Thiết kế giúp làm thuận lợi, tiết kiệm.
+
+#4|1|1|Thiết kế sản phẩm
+M|🔢|Thiết kế sản phẩm công nghệ gồm mấy bước chính?|4 bước|2 bước|3 bước|5 bước|Gồm 4 bước.
+M|💭|Bước đầu tiên khi thiết kế sản phẩm là gì?|Hình thành ý tưởng về sản phẩm|Làm sản phẩm mẫu|Đánh giá và hoàn thiện|Vẽ phác thảo, chọn vật liệu|Có ý tưởng trước.
+O|🔢|Sắp xếp 4 bước thiết kế sản phẩm|Hình thành ý tưởng>Vẽ phác thảo, chọn vật liệu, dụng cụ>Làm sản phẩm mẫu>Đánh giá và hoàn thiện|Ý tưởng, phác thảo, làm mẫu, đánh giá.
+M|🔧|Kim đồng hồ bìa gắn chặt quá không xoay được. Ở bước hoàn thiện em làm gì?|Chỉnh lại mối ghép ở trục kim cho xoay dễ, chắc|Bỏ đi, làm lại từ đầu|Dán chặt kim vào mặt số|Cắt bỏ kim phút|Đánh giá rồi điều chỉnh chỗ chưa đạt.
+G|🔗|Nối bước thiết kế với công việc|Hình thành ý tưởng=Xác định tên, chức năng, hình dáng;Vẽ phác thảo=Vẽ hình dáng, chọn vật liệu;Làm sản phẩm mẫu=Gia công, lắp ráp theo bản vẽ;Đánh giá và hoàn thiện=Kiểm tra theo tiêu chí, điều chỉnh
+
+#5|1|1|Sử dụng điện thoại
+M|📞|Điện thoại cố định thường gồm hai bộ phận cơ bản nào?|Ống nghe và nói, bàn phím|Loa và màn hình cảm ứng|Camera và cổng sạc|Đèn pin và nút âm lượng|Nghe nói bằng ống nghe, bấm số trên bàn phím.
+M|🚒|Số điện thoại khẩn cấp gọi cứu hoả là số nào?|114|111|113|115|114 là cứu hoả.
+M|🚑|Số 115 dùng để gọi dịch vụ nào?|Cấp cứu y tế|Công an|Tìm kiếm, cứu nạn|Bảo vệ trẻ em|115 là cấp cứu.
+M|✈️|Biểu tượng máy bay trên màn hình điện thoại nghĩa là gì?|Đang ở chế độ máy bay, không gọi thông thường được|Đang dùng wifi nhanh|Sắp hết pin|Đang mở bản đồ hàng không|Chế độ máy bay ngắt sóng di động.
+M|🔌|Việc nào dùng điện thoại KHÔNG an toàn?|Vừa sạc pin vừa chơi trò chơi hoặc gọi điện|Giảm âm lượng nơi công cộng|Hỏi bố mẹ trước khi tải ứng dụng|Ghi nhớ số của bố mẹ|Dễ nóng máy, cháy nổ pin.
+M|👋|Quy tắc lịch sự khi bắt đầu cuộc gọi là gì?|Chào hỏi, xưng tên, nêu mục đích|Hỏi ngay việc cần rồi tắt|Nói thật to|Im lặng chờ người nghe|Chào và giới thiệu trước.
+M|🔥|Thấy nhà bên đường cháy, An mượn điện thoại gọi số nào?|114|111|113|115|Cháy thì gọi 114.
+M|🧒|Ở nhà một mình, người lạ gọi hỏi bố mẹ. Em trả lời thế nào?|"Bố mẹ cháu đang bận, chú nhắn lại tên và số để bố mẹ gọi lại ạ"|"Bố mẹ đi vắng, chỉ có mình cháu"|Đọc địa chỉ nhà cho chú ấy|Quát to rồi dập máy|Không cho biết em ở nhà một mình.
+M|💬|Lan viết địa chỉ nhà, số của mẹ lên khung chat có người lạ. Nguy cơ gì?|Mất an toàn thông tin, dễ bị kẻ xấu lợi dụng|Điện thoại hết pin nhanh|Mạng wifi bị ngắt|Hỏng loa và micro|Không công khai thông tin cá nhân.
+G|🚨|Nối số khẩn cấp với dịch vụ|111=Bảo vệ trẻ em;112=Tìm kiếm, cứu nạn;113=Công an;114=Cứu hoả
+O|📱|Sắp xếp các thao tác gọi điện trên điện thoại di động|Mở ứng dụng Điện thoại>Chọn người trong danh bạ hoặc nhập số>Nhấn nút Gọi màu xanh>Nói xong nhấn nút Kết thúc màu đỏ|Mở, chọn, gọi, kết thúc.
+G|✏️|Khi gọi điện cần (1), xưng danh, nêu mục đích; thái độ (2); giọng nói (3); không (4) kết thúc cuộc gọi|(1)=chào hỏi;(2)=thân thiện;(3)=từ tốn;(4)=bất ngờ
+G|✏️|Không dùng điện thoại khi đang (1); chỉ dùng khi (2); thời gian (3); (4) thông tin|(1)=sạc pin;(2)=cần thiết;(3)=vừa phải;(4)=bảo mật
+
+#6|1|1|Sử dụng tủ lạnh
+M|🧊|Chức năng chính của tủ lạnh là gì?|Bảo quản thực phẩm ở nhiệt độ thấp, để được lâu hơn|Làm chín thức ăn|Sấy khô thực phẩm|Diệt sạch mọi vi khuẩn|Lạnh giúp thực phẩm lâu hỏng.
+M|🚪|Tủ lạnh gia đình thường có hai khoang chính nào?|Khoang làm lạnh và khoang cấp đông|Khoang trên và khoang giữa|Khoang rau và khoang thịt|Khoang khử mùi và khoang đá|Hai khoang: lạnh và đông.
+M|❄️|Nhiệt độ khoang cấp đông thường ở mức nào?|Dưới 0°C|Từ 1°C đến 7°C|Từ 8°C đến 15°C|Trên 20°C|Cấp đông dưới 0°C.
+M|🌡️|Khoang làm lạnh thường giữ nhiệt độ bao nhiêu?|Từ 1°C đến 7°C|Dưới 0°C|Từ 10°C đến 15°C|Từ 15°C đến 20°C|Đủ lạnh nhưng không đóng đá.
+M|🍲|Vì sao không để thức ăn còn nóng vào tủ lạnh?|Tủ tốn điện, dễ hỏng, ảnh hưởng thực phẩm khác|Thức ăn đóng băng ngay|Rau mất màu|Tủ không có ngăn cho đồ chín|Để nguội rồi mới cất.
+M|🍱|Đậy nắp hoặc bọc thức ăn trong tủ lạnh có tác dụng gì?|Tránh lẫn mùi, giữ vệ sinh|Làm thức ăn nhanh nguội|Chứa gấp đôi đồ|Làm tủ ấm lên|Đậy kín giữ an toàn thực phẩm.
+M|💧|Tủ đóng tuyết dày hoặc chảy nước ra sàn, em làm gì?|Báo người lớn kiểm tra, xử lí|Dùng dao cạy tuyết|Tự rút điện, tháo vỏ tủ|Đóng cửa và không nói|Không tự sửa đồ điện.
+M|🥩|Cất thịt lợn (dùng tuần sau), rau cải, trứng, sữa thế nào?|Thịt vào cấp đông; rau, trứng, sữa vào làm lạnh|Tất cả vào cấp đông|Thịt và trứng cấp đông; rau, sữa làm lạnh|Tất cả vào một ngăn làm lạnh|Chỉ thịt để lâu cần cấp đông.
+M|🍋|Cách khử mùi tủ lạnh an toàn, tiết kiệm là gì?|Vệ sinh tủ, đặt lát chanh, vỏ cam quýt hoặc bã cà phê|Xịt nước hoa vào tủ|Để bát nước xà phòng|Mở cửa tủ cả ngày|Dùng nguyên liệu tự nhiên.
+M|📦|Vì sao không nên nhồi quá nhiều thực phẩm vào tủ?|Khí lạnh không lưu thông, đồ dễ ôi, tốn điện|Thực phẩm bị ép thành nước|Cửa tủ tự khoá|Nhiệt độ xuống âm 50 độ|Cần chỗ cho khí lạnh đi.
+G|🔗|Nối khoang với đặc điểm|Khoang cấp đông=Dưới 0°C, làm đá, trữ thịt cá lâu ngày;Khoang làm lạnh=1°C đến 7°C, giữ rau, sữa, thức ăn chín
+G|🥬|Nối thực phẩm với vị trí bảo quản|Đá viên, kem, thịt cá trữ đông=Khoang cấp đông;Rau củ, táo, cam=Ngăn rau củ dưới cùng;Sữa, nước lọc, trứng=Kệ cánh cửa;Thức ăn chín trong hộp kín=Ngăn trên khoang làm lạnh
+G|🛠️|Nối biểu hiện bất thường với cách nhận biết|Tủ kêu ồn lớn=Tủ rung lắc, kêu to;Tủ có mùi hôi=Mở tủ thấy mùi khó chịu;Tủ đóng tuyết=Ngăn đá bám tuyết dày;Tủ chảy nước=Có vũng nước dưới chân tủ
+G|✏️|Dùng khoang (1) để trữ đông; không cất (2); không chứa (3) thực phẩm; dùng (4) hoặc hộp đựng|(1)=cấp đông;(2)=thực phẩm nóng;(3)=quá nhiều;(4)=màng bọc
+O|🍵|Sắp xếp cách cất canh nóng và thịt gà còn thừa|Chờ canh nguội>Cho vào hộp có nắp hoặc bọc kín>Đặt vào khoang làm lạnh|Nguội, đậy kín rồi cất ngăn lạnh.

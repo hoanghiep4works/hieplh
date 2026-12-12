@@ -3,7 +3,7 @@ from pathlib import Path
 
 path = Path("android/app/src/main/AndroidManifest.xml")
 xml = path.read_text(encoding="utf-8")
-xml = xml.replace('android:label="tin_hoc_nhi"', 'android:label="Tin Học Nhí"')
+xml = xml.replace('android:label="tin_hoc_nhi"', 'android:label="Vui Học Nhí"')
 
 intent = '<intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>'
 if "TTS_SERVICE" not in xml:

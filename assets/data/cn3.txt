@@ -1,0 +1,40 @@
+# CÔNG NGHỆ LỚP 3 - theo đề cương học kì I, 2026-2027 (cách ghi: xem README.md)
+@1|Công nghệ và đời sống
+
+#1|1|1|Tự nhiên và công nghệ
+M|🐦|Đâu là đối tượng tự nhiên?|Chim sẻ|Xe máy|Điện thoại|Chim sẻ có sẵn trong tự nhiên.
+M|📱|Vật nào là sản phẩm công nghệ?|Điện thoại|Biển|Chim sẻ|Điện thoại do con người làm ra.
+M|🌿|Đối tượng tự nhiên là gì?|Những đối tượng có sẵn trong tự nhiên, không do con người tạo ra|Những sản phẩm con người làm ra để phục vụ đời sống|Những đồ vật dùng điện trong nhà|Tự nhiên có sẵn, con người không tạo ra.
+M|🏭|Sản phẩm công nghệ là gì?|Những sản phẩm con người làm ra để phục vụ đời sống|Những đối tượng có sẵn trong tự nhiên|Các loài cây và con vật hoang dã|Công nghệ là do con người làm ra.
+M|♻️|Chúng ta phải sử dụng sản phẩm công nghệ như thế nào?|Phù hợp, tiết kiệm, an toàn và hiệu quả|Càng nhiều càng tốt|Dùng tuỳ thích, không cần giữ gìn|Dùng đúng cách để an toàn và không lãng phí.
+M|🧊|Sản phẩm nào do con người làm ra để phục vụ cuộc sống?|Tủ lạnh|Con sông|Hòn đá|Tủ lạnh là sản phẩm công nghệ.
+M|✏️|"Sản phẩm công nghệ là do con người làm ra, còn ... không do con người làm ra mà có sẵn trong tự nhiên."|đối tượng tự nhiên|máy thu hình|quạt điện|Đối tượng tự nhiên có sẵn.
+G|🔗|Nối sản phẩm công nghệ với tác dụng chính|Bóng đèn điện=Chiếu sáng căn phòng;Quạt điện=Làm mát căn phòng;Tủ lạnh=Cất và bảo quản thức ăn;Ti vi=Chiếu phim, giải trí
+
+#2|1|1|Sử dụng đèn học
+M|💡|Đèn học thường có các bộ phận chính nào?|Bóng đèn, chụp đèn, công tắc, thân đèn, dây nguồn, đế đèn|Bóng đèn, chụp đèn, dây đèn, thân đèn, dây nguồn, đế đèn|Bóng đèn, cánh quạt, lồng quạt, đế đèn|Đèn học có 6 bộ phận chính.
+M|👀|Để bảo vệ mắt khi dùng đèn học, em cần chú ý gì?|Không để ánh sáng đèn chiếu vào mắt|Để ánh sáng chiếu thẳng vào mắt|Để đèn thật sát mắt|Ánh sáng chiếu vào mắt làm chói, mỏi mắt.
+M|📖|Đèn học có tác dụng gì?|Cung cấp ánh sáng, giúp bảo vệ mắt khi học và làm việc|Làm mát căn phòng|Phát chương trình ca nhạc|Đèn đủ sáng giúp mắt đỡ mỏi.
+M|⚠️|Đèn học nhấp nháy rồi không sáng, em cần làm gì?|Báo người lớn để đảm bảo an toàn|Mặc kệ và tiếp tục dùng|Tự tháo đèn ra sửa|Không tự sửa đồ điện.
+M|🔆|Bộ phận nào của đèn học phát ra ánh sáng?|Bóng đèn|Chụp đèn|Đế đèn|Bóng đèn phát ra ánh sáng.
+O|🔢|Sắp xếp đúng trình tự sử dụng đèn học|Đặt đèn ở vị trí phù hợp>Bật đèn>Điều chỉnh độ cao, độ sáng, hướng chiếu>Tắt đèn khi không dùng|Đặt, bật, chỉnh rồi tắt.
+G|🔗|Nối bộ phận đèn học với tác dụng|Công tắc=Bật và tắt đèn;Chụp đèn=Bảo vệ bóng, tập trung ánh sáng, chống chói;Bóng đèn=Phát ra ánh sáng;Đế đèn=Giữ cho đèn đứng vững
+M|🖐️|Vì sao không được dùng tay ướt chạm vào phích cắm, ổ điện?|Nước dẫn điện nên có thể bị điện giật|Tay ướt làm phích cắm đổi màu|Đèn sẽ sáng yếu hơn|Tay phải khô ráo khi dùng đồ điện.
+
+#3|1|1|Sử dụng quạt điện
+M|🌀|Quạt điện thường gồm những bộ phận chính nào?|Hộp động cơ, cánh, lồng, thân, đế, bộ phận điều khiển, dây nguồn|Chụp đèn, bóng đèn, công tắc, đế đèn|Ăng ten, loa, núm dò kênh|Quạt có động cơ, cánh, lồng, thân, đế và nút điều khiển.
+M|🧱|Vì sao phải đặt quạt trên bề mặt bằng phẳng, chắc chắn?|Để quạt không đổ, không rung lắc và an toàn|Để quạt trông đẹp hơn|Để quạt quay nhanh hơn|Đặt vững giúp tránh đổ quạt.
+O|🔢|Sắp xếp các bước dùng quạt điện đúng cách|Đặt quạt trên bề mặt phẳng, chắc chắn>Bật quạt, chọn tốc độ>Điều chỉnh hướng gió>Tắt quạt khi không dùng|Đặt quạt, bật, chỉnh gió rồi tắt.
+
+#4|1|1|Sử dụng máy thu thanh
+M|📻|Máy thu thanh có tác dụng gì?|Thu tín hiệu của đài phát thanh và phát ra âm thanh|Ghi hình các tiết mục ca nhạc|Làm mát căn phòng|Máy thu thanh nhận tín hiệu và phát qua loa.
+O|📡|Sắp xếp hoạt động của đài phát thanh và máy thu thanh|Âm thanh được thu lại, chuyển thành tín hiệu>Tín hiệu được truyền đến đài phát thanh>Đài phát tín hiệu ra môi trường>Máy thu thanh nhận qua ăng ten, phát ra loa|Từ phòng thu đến chiếc loa nhà em.
+M|🎙️|Đài phát thanh có vai trò gì?|Sản xuất chương trình phát thanh và phát tín hiệu qua ăng ten|Thu tín hiệu rồi phát ra loa ở nhà em|Ghi hình ca nhạc thiếu nhi|Đài phát, máy thu thanh nhận.
+M|🎶|Muốn nghe ca nhạc thiếu nhi trên đài, nên chọn kênh thế nào?|Chọn AM hoặc FM, rồi xoay núm TUNING đến khi nghe rõ|Cắm dây rồi sờ tay vào ăng ten|Xoay âm lượng to nhất ngay từ đầu|Chọn băng sóng rồi dò kênh.
+M|🎚️|"Chọn AM hoặc FM. Xoay núm dò kênh ... tới khi nghe rõ."|TUNING|ON/OFF|VOLUME|TUNING là núm dò kênh.
+
+#5|1|1|Sử dụng máy thu hình (ti vi)
+M|📺|Nên ngồi xem ti vi thế nào để bảo vệ mắt và sức khoẻ?|Ngồi chính diện, giữ khoảng cách an toàn theo khuyến cáo|Ngồi lệch sang một góc thật nghiêng|Ngồi thật sát màn hình|Ngồi đúng vị trí và không quá gần.
+M|📡|"Đài truyền hình phát tín hiệu qua ăng ten hoặc truyền qua ..."|cáp truyền hình|dây nguồn điện|bóng đèn điện|Tín hiệu có thể truyền qua cáp.
+O|🔢|Sắp xếp các bước dùng ti vi bằng điều khiển từ xa|Bật ti vi (nút ON/OFF)>Điều chỉnh âm lượng vừa đủ nghe>Chọn kênh bằng phím số hoặc nút P>Tắt ti vi khi không xem|Xem xong nhớ tắt.
+T|😵|Xem ti vi quá gần, quá lâu có thể gây mỏi mắt, cận thị.|D|Còn ảnh hưởng cột sống, giấc ngủ và việc học.

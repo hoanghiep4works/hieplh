@@ -8,11 +8,13 @@ import '../widgets.dart';
 
 class ExamScreen extends StatefulWidget {
   final AppStore store;
+  final Subject subject;
   final int grade;
   final ExamKind kind;
   const ExamScreen(
       {super.key,
       required this.store,
+      required this.subject,
       required this.grade,
       required this.kind});
 
@@ -21,7 +23,8 @@ class ExamScreen extends StatefulWidget {
 }
 
 class _ExamScreenState extends State<ExamScreen> {
-  late final Course course = widget.store.courses[widget.grade]!;
+  late final Course course =
+      widget.store.course(widget.subject, widget.grade);
   late final List<QuizItem> items = widget.kind.build(course);
   late final DateTime deadline =
       DateTime.now().add(Duration(minutes: widget.kind.minutes));
@@ -66,7 +69,8 @@ class _ExamScreenState extends State<ExamScreen> {
     for (final i in items) {
       widget.store.markAnswer(i.q.id, i.correct);
     }
-    widget.store.recordExam(widget.grade, widget.kind, score);
+    widget.store
+        .recordExam(widget.subject, widget.grade, widget.kind, score);
     Media.play('finish', widget.store.sound);
     setState(() => submitted = true);
   }

@@ -12,6 +12,15 @@ M|💿|Đâu là phần mềm?|PowerPoint|Màn hình|Con chuột|Loa|Phần mề
 T|⚙️|Phần cứng và phần mềm cần có nhau để máy tính làm việc.|D|Thiếu một trong hai thì máy tính không giúp được em.
 G|🔗|Nối tên với loại|Chuột=Thiết bị vào;Màn hình=Thiết bị ra;Word=Phần mềm ứng dụng;Windows=Hệ điều hành
 T|🔌|Rút điện đột ngột khi máy đang chạy có thể làm hỏng phần cứng, phần mềm.|D|Em nên tắt máy đúng cách.
+# Câu hỏi theo đề cương học kì I
+M|⌨️|Bộ phận nào là phần cứng?|Bàn phím máy tính|Trò chơi máy tính|Phần mềm trình chiếu|Ứng dụng xem video|Phần cứng sờ được.
+M|❌|Phát biểu nào về phần mềm là SAI?|Chương trình luyện gõ bàn phím là phần cứng|Không nhìn thấy hình dạng phần mềm|Có thể thêm hoặc xoá phần mềm|Thấy kết quả phần mềm qua phần cứng|Chương trình là phần mềm.
+M|🔁|Quan hệ giữa phần cứng và phần mềm là gì?|Phần mềm lưu trong phần cứng và điều khiển phần cứng|Phần cứng làm việc độc lập|Phần mềm chạy không cần phần cứng|Hai thứ không liên quan|Cả hai cần nhau.
+M|🛡️|Việc nào giúp an toàn cho phần cứng và phần mềm?|Tắt máy bằng Start, Power, Shut down|Vừa dùng máy vừa uống nước|Giữ nút nguồn để tắt nhanh|Cài mọi trò chơi miễn phí trên mạng|Tắt máy đúng cách.
+M|🎧|Học trực tuyến cần nhóm phần cứng nào để nghe, nhìn, trao đổi?|Loa hoặc tai nghe, micro, webcam, màn hình|Máy in, máy quét, ổ cứng|Zoom, trình duyệt, micro|Bàn phím, chuột, từ điển|Cần nghe, nói, nhìn.
+G|🔗|Nối thành phần với phân loại và vai trò|Ống kính điện thoại=Phần cứng nhận hình ảnh;Ứng dụng chụp ảnh=Phần mềm điều khiển camera;Thân máy tính=Phần cứng chứa linh kiện xử lí;Phần mềm trình chiếu=Phần mềm soạn và trình chiếu
+G|✏️|Phần mềm được (1) trong phần cứng và (2) phần cứng. Máy tính cần cả (3) và (4)|(1)=lưu trữ;(2)=điều khiển;(3)=phần cứng;(4)=phần mềm
+M|📋|Quy tắc nào giúp dùng máy tính an toàn?|Không để nước gần máy, tắt máy đúng cách, không tự cài phần mềm|Lau máy bằng khăn ướt|Nhấn giữ nút nguồn để tắt|Cài mọi phần mềm thấy trên mạng|An toàn cho cả máy và dữ liệu.
 
 #2|1|1|Gõ bàn phím đúng cách
 M|⇧|Phím nào giữ cùng chữ cái để gõ chữ in hoa?|Shift|Enter|Esc|Tab|Giữ Shift rồi gõ chữ sẽ được chữ hoa.
@@ -19,6 +28,13 @@ M|⌫|Phím Backspace dùng để|Xoá kí tự bên trái con trỏ|Xuống dò
 M|↵|Phím Enter trong soạn thảo dùng để|Xuống dòng mới|Xoá chữ|Viết hoa|Phóng to|Enter bắt đầu một dòng mới.
 G|🔗|Nối phím với chức năng|Caps Lock=Bật/tắt chữ hoa;Delete=Xoá bên phải con trỏ;Space=Gõ dấu cách
 T|🖐️|Gõ đúng cách là dùng cả mười ngón tay.|D|Mỗi ngón phụ trách một số phím nhất định.
+# Câu hỏi theo đề cương học kì I
+M|🖐️|Vị trí xuất phát của các ngón tay ở hàng phím nào?|Hàng phím cơ sở|Hàng phím trên|Hàng phím dưới|Hàng phím số|Đặt tay ở hàng cơ sở.
+M|🔢|Ở hàng phím số, ngón trỏ trái gõ phím nào?|Số 4 và 5|Số 1 và 2|Số 3 và 4|Số 6 và 7|Ngón trỏ trái: 4, 5.
+M|💪|Gõ đúng cách lợi gì cho sức khoẻ?|Ít phải nhìn bàn phím nên đỡ mỏi mắt, mỏi cổ|Bàn phím không kẹt|Máy chạy nhanh hơn|Tiết kiệm điện|Gõ đúng giúp đỡ mỏi.
+M|↩️|Gõ xong một phím hàng số, em cần làm gì?|Đưa ngón tay về hàng phím cơ sở|Giữ ngón ở hàng số|Chuyển xuống hàng dưới|Nhấc hai tay khỏi bàn phím|Luôn trở về vị trí xuất phát.
+G|🔗|Nối ngón tay với phím số phụ trách|Ngón út trái=Số 1;Ngón trỏ trái=Số 4, 5;Ngón trỏ phải=Số 6, 7;Ngón út phải=Số 0
+G|✏️|Gõ đúng giúp tiết kiệm (1), bảo vệ (2). Ngón tay từ (3) (4) lên gõ phím số|(1)=thời gian;(2)=sức khoẻ;(3)=hàng phím cơ sở;(4)=vươn
 
 #3|1|2|Thông tin trên trang web
 M|🌐|Trên trang web có thể có những loại thông tin nào?|Văn bản, hình ảnh, âm thanh, video|Chỉ có chữ|Chỉ có hình|Chỉ có số|Trang web chứa nhiều dạng thông tin.
@@ -26,6 +42,12 @@ M|🔗|Phần nào trên trang web khi nháy chuột sẽ mở trang khác?|Liê
 T|👆|Khi trỏ vào liên kết, con trỏ chuột thường đổi thành hình bàn tay.|D|Đó là dấu hiệu nhận biết liên kết.
 T|✅|Thông tin nào trên trang web cũng chính xác.|S|Em cần chọn nguồn đáng tin và hỏi người lớn.
 G|🔗|Nối thông tin với dạng của nó|Bài thơ=Văn bản;Ảnh Vịnh Hạ Long=Hình ảnh;Bài hát=Âm thanh;Phim hoạt hình=Video
+# Câu hỏi theo đề cương học kì I
+M|🌐|Trang web thường có các loại thông tin chính nào?|Văn bản, hình ảnh, âm thanh, video, siêu liên kết|Chỉ văn bản và hình ảnh|Chỉ âm thanh và video|Chỉ hình ảnh và siêu liên kết|Nhiều dạng thông tin.
+M|👆|Dấu hiệu nào cho biết vị trí có siêu liên kết?|Con trỏ chuyển thành hình bàn tay|Chữ rất to|Luôn ở góc trên bên trái|Có màu đỏ|Trỏ vào sẽ thấy bàn tay.
+M|🚫|Tác hại nào KHÔNG xảy ra khi trẻ vào trang web không phù hợp?|Vỡ màn hình, hỏng bàn phím|Bị lừa đảo, dụ dỗ, bắt nạt|Có suy nghĩ tiêu cực|Lãng phí thời gian|Hại là ở nội dung, không làm vỡ máy.
+G|✏️|Trang web có văn bản, (1), (2), video và (3). Trang web là một (4)|(1)=hình ảnh;(2)=âm thanh;(3)=siêu liên kết;(4)=siêu văn bản
+M|📑|Thế nào là siêu văn bản?|Văn bản có nhiều dạng dữ liệu và siêu liên kết|Văn bản chữ thật to|Văn bản chỉ có số|Văn bản in trên giấy|Siêu văn bản có liên kết tới nơi khác.
 
 #4|1|3|Tìm kiếm thông tin trên Internet
 M|🔎|Đâu là máy tìm kiếm?|Google|Paint|Word|Calculator|Máy tìm kiếm giúp tìm thông tin theo từ khoá.
@@ -33,6 +55,13 @@ M|🔑|Để tìm ảnh hoa sen, từ khoá phù hợp nhất là|hoa sen|abc|h�
 O|🧭|Sắp xếp các bước tìm kiếm thông tin|Mở trình duyệt>Mở máy tìm kiếm>Gõ từ khoá>Nhấn Enter>Chọn kết quả phù hợp|Đọc kĩ trước khi chọn kết quả.
 T|📢|Kết quả đầu tiên luôn là kết quả đúng nhất.|S|Kết quả đầu có thể là quảng cáo.
 T|🛡️|Khi tìm thấy nội dung không phù hợp, em nên đóng lại và báo người lớn.|D|Đó là cách tự bảo vệ mình.
+# Câu hỏi theo đề cương học kì I
+M|🔎|Đâu là địa chỉ của một máy tìm kiếm phổ biến?|google.com|hanhtrangso.nxbgd.vn|vietnamtourism.gov.vn|canva.com|Google là máy tìm kiếm.
+M|🔑|Từ thể hiện nội dung muốn tìm trên Internet gọi là gì?|Từ khoá|Siêu văn bản|Máy tìm kiếm|Địa chỉ trang web|Đó là từ khoá.
+M|💨|Tìm "Vai trò của không khí đối với con người", từ khoá nào phù hợp nhất?|Vai trò của không khí đối với con người|Không khí|Con người|Không khí ở đâu|Từ khoá đủ ý cho kết quả đúng.
+G|🛡️|Nối tình huống Internet với cách xử lí|Mở nhầm trang có hình bạo lực=Đóng trang, báo người lớn;Người lạ rủ làm thử thách nguy hiểm=Không trả lời, nhờ người lớn chặn;Muốn tải phần mềm mà bị đòi tiền=Nhờ người lớn tìm bản có bản quyền;Cần tư liệu về các đời vua Hùng=Tìm từ khoá và chọn trang uy tín
+G|✏️|Cần xác định (1), truy cập (2), gõ từ khoá rồi nhấn (3), sau đó nháy vào một (4)|(1)=từ khoá;(2)=máy tìm kiếm;(3)=Enter;(4)=siêu liên kết
+O|🔎|Sắp xếp các bước tìm thông tin bằng máy tìm kiếm|Xác định từ khoá>Mở trình duyệt, vào google.com>Gõ từ khoá, nhấn Enter>Nháy vào liên kết phù hợp|Đúng 4 bước.
 
 #5|1|3|Thao tác với tệp và thư mục
 G|⌨️|Nối phím tắt với chức năng|Ctrl + C=Sao chép;Ctrl + V=Dán;Ctrl + X=Cắt (di chuyển);Ctrl + Z=Hoàn tác
@@ -40,6 +69,15 @@ O|📄|Sắp xếp các bước sao chép một tệp sang thư mục khác|Ch�
 M|🗑️|Tệp bị xoá trên ổ đĩa máy tính thường được chuyển vào|Recycle Bin|Desktop|Paint|Start|Từ thùng rác có thể khôi phục tệp.
 M|✂️|Muốn di chuyển tệp, em dùng cặp lệnh|Cut và Paste|Copy và Delete|Rename và Print|New và Open|Cut rồi Paste làm tệp chuyển sang chỗ mới.
 T|📁|Trong cùng một thư mục có thể đặt hai tệp trùng tên và trùng loại.|S|Máy tính không cho phép trùng tên như vậy.
+# Câu hỏi theo đề cương học kì I
+M|✏️|Nút lệnh Rename dùng để làm gì?|Đổi tên tệp hoặc thư mục|Tạo thư mục mới|Xoá tệp|Sao chép tệp|Rename là đổi tên.
+M|📂|Muốn di chuyển thư mục sang chỗ khác, chọn lệnh nào?|Move to|Copy|Paste|Delete|Move to là chuyển đến.
+M|🆚|Di chuyển và sao chép thư mục khác nhau thế nào?|Di chuyển: chỉ còn ở chỗ mới; sao chép: có ở cả hai chỗ|Di chuyển làm mất dữ liệu|Di chuyển chỉ dùng cho tệp|Sao chép làm đổi tên thư mục gốc|Sao chép giữ bản cũ.
+M|⚠️|Huy tự ý xoá tệp lạ trong thư mục Windows. Hậu quả dễ xảy ra là gì?|Lỗi chương trình, treo máy|Máy chạy nhanh hơn|Hỏng bàn phím và chuột|Ảnh ở ổ D: tự đổi tên|Không xoá tệp hệ thống.
+M|💽|Muốn chép thư mục vào USB mà máy trường vẫn còn, làm thế nào?|Chọn thư mục, Copy, mở USB, Paste|Chọn thư mục, Move to, chọn USB|Delete rồi Paste vào USB|Rename thành tên USB|Copy giữ nguyên bản gốc.
+G|⚠️|Nối thao tác nhầm với tác hại|Xoá, đổi tên tệp của chương trình=Lỗi chương trình, treo máy;Di chuyển tệp của người khác=Đảo lộn, gây khó cho họ;Sao một tệp đến quá nhiều nơi=Khó quản lí, tốn bộ nhớ;Xoá nhầm bài tập của mình=Mất bài, mất thông tin
+G|✏️|Chỉ thao tác với tệp mình (1). Thao tác nhầm làm (2), gây (3), đảo lộn (4) thông tin|(1)=tự tạo ra;(2)=mất thông tin;(3)=lỗi chương trình;(4)=tổ chức lưu trữ
+M|🌳|Minh Anh đổi từ Nhom_1 sang Nhom_2. Cách cập nhật cây thư mục nhanh nhất?|Dùng Move to chuyển thư mục Minh_Anh sang Nhom_2|Xoá rồi làm lại từ đầu|Đổi tên Nhom_1 thành Nhom_2|Sao chép cả ổ D:|Tệp bên trong đi theo thư mục.
 
 #6|1|4|Sử dụng phần mềm khi được phép
 T|🆓|Có phần mềm miễn phí và phần mềm phải trả tiền.|D|Phần mềm trả tiền cần mua mới được dùng.
@@ -47,6 +85,13 @@ T|🏴‍☠️|Dùng phần mềm bẻ khoá là việc làm đúng.|S|Đó là
 M|📜|Muốn dùng phần mềm trả phí, em cần|Mua và được cấp phép|Lấy trộm mật khẩu|Sao chép lậu|Dùng bẻ khoá|Sử dụng khi được phép là tôn trọng tác giả.
 M|📲|Muốn cài trò chơi trên máy của bố, em nên|Xin phép bố trước|Cài lén|Cài thật nhiều|Xoá tệp của bố|Cần được người lớn đồng ý.
 T|⚠️|Phần mềm tải từ trang lạ có thể chứa virus.|D|Chỉ tải từ nguồn tin cậy và có người lớn hướng dẫn.
+# Câu hỏi theo đề cương học kì I
+M|🆓|Phần mềm miễn phí được giới thiệu trong sách giáo khoa là gì?|Kiran's Typing Tutor|Microsoft PowerPoint|Tutor for Adobe Photoshop|mtd-Lac Viet Dictionaries|Đây là phần mềm luyện gõ miễn phí.
+M|📜|Phần mềm được tác giả cho phép sử dụng gọi là gì?|Phần mềm có bản quyền|Phần mềm chia sẻ|Phần mềm dùng thử|Phần mềm trực tuyến|Được phép dùng là có bản quyền.
+M|⚖️|Vì sao chỉ nên dùng phần mềm có bản quyền?|An toàn thông tin, đúng pháp luật, bảo vệ tác giả|Vì luôn miễn phí|Vì không cần Internet|Vì tự nâng cấp phần cứng|Tôn trọng công sức tác giả.
+M|🆓|Cặp nào gồm hai phần mềm miễn phí?|Unikey và Scratch 3|Microsoft PowerPoint và Unikey|Scratch 3 và mtd-Lac Viet|PowerPoint và mtd-Lac Viet|Unikey, Scratch 3 miễn phí.
+M|💳|Đâu là phần mềm KHÔNG miễn phí?|Microsoft PowerPoint|Unikey|Scratch 3|Kiran's Typing Tutor|PowerPoint phải trả phí.
+G|✏️|Phần mềm là tài sản của (1). Dùng phần mềm không có (2) có thể (3) và nhiễm (4)|(1)=tác giả;(2)=bản quyền;(3)=vi phạm pháp luật;(4)=virus máy tính
 
 #7|1|5|Tạo bài trình chiếu
 M|➕|Lệnh nào thêm một trang chiếu mới?|New Slide|Save|Print|Close|New Slide nằm trên thẻ Home.
@@ -54,6 +99,14 @@ M|🖼️|Để chèn ảnh từ máy tính, em chọn thẻ|Insert|Review|View|
 M|💾|Phím tắt để lưu bài là|Ctrl + S|Ctrl + P|Ctrl + N|Ctrl + X|S là Save, nghĩa là lưu.
 O|🔢|Sắp xếp các bước chèn ảnh vào trang chiếu|Chọn trang chiếu>Chọn thẻ Insert>Chọn Pictures>Chọn ảnh rồi nhấn Insert|Chọn đúng trang trước khi chèn.
 T|📌|Trang chiếu đầu tiên thường ghi tiêu đề bài trình chiếu.|D|Người xem biết ngay chủ đề.
+# Câu hỏi theo đề cương học kì I
+M|🇻🇳|Phần mềm nào hỗ trợ gõ tiếng Việt?|Unikey|PowerPoint|Windows Media Player|Google Chrome|Unikey giúp gõ dấu.
+M|⌨️|Hai kiểu gõ tiếng Việt phổ biến nhất là gì?|Telex và VNI|Telex và QWERTY|VNI và Arial|Times New Roman và Telex|Arial, Times là phông chữ.
+M|🔤|Gõ Telex, muốn có chữ ă em nhấn gì?|aw|aa|as|ar|aw được ă.
+M|✍️|Gõ Telex cụm "khiêm tốn" bằng dãy nào?|khieem toons|khiem toonr|khieem toonr|khieem toonf|ee là ê, oo là ô, s là sắc.
+M|🅴|Unikey đang ở chữ E, gõ "Truwowfng em" sẽ hiện gì?|Truwowfng em|Trường em|Trương em|Truong em|Chế độ E là gõ tiếng Anh, không bỏ dấu.
+G|⌨️|Nối cách gõ Telex với kết quả|ddi chowi=Đi chơi;Uoongs nuwowcs=Uống nước;Quee huwowng=Quê hương;Baor tafng=Bảo tàng
+G|✏️|Bật gõ (1); định dạng chữ ở nhóm (2); tạo danh sách bằng (3); lưu bằng Save hoặc (4)|(1)=tiếng Việt;(2)=Font;(3)=Bullets;(4)=Save As
 
 #8|1|5|Định dạng văn bản trên trang chiếu
 G|🔤|Nối nút lệnh với chức năng|B=Chữ đậm;I=Chữ nghiêng;U=Gạch chân
@@ -61,6 +114,11 @@ M|🎨|Lệnh Font Color dùng để|Đổi màu chữ|Đổi màu nền máy|Xo
 M|🔠|Lệnh Font Size dùng để|Đổi cỡ chữ|Đổi tên tệp|Chèn ảnh|Tạo trang mới|Số càng lớn thì chữ càng to.
 T|👓|Nên chọn màu chữ tương phản với màu nền để dễ đọc.|D|Ví dụ chữ đen trên nền trắng.
 O|✏️|Sắp xếp các bước tô đỏ tiêu đề|Chọn phần chữ tiêu đề>Mở Font Color>Chọn màu đỏ|Phải chọn chữ trước rồi mới định dạng.
+# Câu hỏi theo đề cương học kì I
+M|•|Nút Bullets nằm trong nhóm lệnh nào của dải Home?|Paragraph|Font|Slides|Drawing|Bullets thuộc nhóm đoạn văn.
+M|🅱️|Muốn chữ vừa đậm vừa nghiêng, nháy cặp nút nào?|B và I|B và U|I và U|A và B|B là đậm, I là nghiêng.
+M|➖|Muốn bỏ gạch đầu dòng ở dòng thứ 5, cách nhanh nhất?|Chọn dòng, mở mũi tên cạnh Bullets, chọn None|Xoá dòng rồi gõ lại|Nhấn Delete cuối dòng|Vào Transitions chọn None|Chọn None để bỏ.
+G|🔤|Nối nút lệnh với chức năng|B=Chữ đậm;I=Chữ nghiêng;U=Chữ gạch chân;A có vạch màu=Chọn màu chữ
 
 #9|1|5|Hiệu ứng chuyển trang
 M|✨|Hiệu ứng chuyển trang nằm ở thẻ nào?|Transitions|Insert|Home|Design|Transitions là chuyển tiếp giữa các trang.
@@ -68,6 +126,12 @@ T|🎬|Hiệu ứng chuyển trang xuất hiện khi trình chiếu.|D|Khi chuy�
 T|😵|Càng dùng nhiều kiểu hiệu ứng thì bài càng dễ theo dõi.|S|Quá nhiều hiệu ứng làm người xem mất tập trung.
 M|📚|Muốn mọi trang dùng cùng một hiệu ứng, em chọn|Apply To All|New Slide|Delete|Undo|Apply To All nghĩa là áp dụng cho tất cả.
 O|🔢|Sắp xếp các bước tạo hiệu ứng chuyển trang|Chọn trang chiếu>Mở thẻ Transitions>Chọn một hiệu ứng>Trình chiếu để kiểm tra|Luôn xem thử sau khi chọn.
+# Câu hỏi theo đề cương học kì I
+M|🎬|Tạo hiệu ứng chuyển trang ở dải lệnh nào?|Transitions|Home|Insert|Design|Transitions.
+M|1️⃣|Mỗi trang chiếu dùng tối đa mấy kiểu hiệu ứng chuyển trang?|1 kiểu duy nhất|2 kiểu|3 kiểu|Không giới hạn|Mỗi trang một kiểu.
+M|⛔|Muốn bỏ hiệu ứng chuyển trang đã chọn, chọn nút nào?|None|Cut|Fade|Push|None là không hiệu ứng.
+M|▶️|Phím nào trình chiếu từ trang đầu tiên?|F5|F1|Esc|Enter|F5.
+G|✏️|Thêm (1) để bài (2) hơn. Nút lệnh ở dải (3), mỗi trang dùng (4) một kiểu|(1)=hiệu ứng chuyển trang;(2)=ấn tượng;(3)=Transitions;(4)=duy nhất
 
 #10|2|5|Phần mềm soạn thảo văn bản
 M|📝|Phần mềm nào dùng để soạn thảo văn bản?|Word|Paint|Calculator|Scratch|Word giúp soạn thư, bài thơ, báo tường.

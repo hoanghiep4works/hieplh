@@ -12,6 +12,10 @@ M|☔|Trời sắp mưa nên em mang áo mưa. Đâu là quyết định?|Mang �
 T|🧠|Thông tin giúp em đưa ra quyết định.|D|Biết thông tin thì em chọn việc làm phù hợp hơn.
 G|🔗|Nối thông tin với quyết định phù hợp|Trống báo vào lớp=Vào lớp học;Trời lạnh=Mặc áo ấm;Đèn xanh=Được đi tiếp
 O|🔢|Sắp xếp đúng trình tự|Nhận thông tin>Suy nghĩ>Quyết định>Hành động|Em nhận thông tin, suy nghĩ, quyết định rồi mới làm.
+# Câu hỏi theo đề cương học kì I
+M|🗂️|Ba dạng thông tin thường gặp là gì?|Dạng chữ, hình ảnh, âm thanh|Dạng số, văn bản, hình vẽ|Dạng bảng, sơ đồ, chữ viết|Ta thường gặp chữ, hình và âm thanh.
+M|🌧️|Tình huống nào thể hiện "thông tin dẫn đến quyết định"?|Thấy mây đen, Nam quyết định mang ô|Nam bật quạt khi đọc truyện|Nam mở sách xem bài tập|Mây đen là thông tin, mang ô là quyết định.
+M|✏️|"Những gì em biết và thu nhận được từ thế giới xung quanh gọi là ..."|thông tin|bộ não|thư mục gốc|Đó là thông tin.
 
 #2|1|1|Xử lí thông tin
 M|👂|Bộ phận nào giúp em thu nhận âm thanh?|Tai|Mắt|Mũi|Tay|Tai giúp em nghe âm thanh.
@@ -19,6 +23,10 @@ M|🧠|Bộ phận nào của con người xử lí thông tin?|Bộ não|Bàn c
 T|🤖|Máy giặt tự động cũng có thể xử lí thông tin.|D|Máy giặt nhận lệnh từ nút bấm rồi giặt theo chế độ đã chọn.
 G|🔗|Nối giác quan với việc làm|Mắt=Nhìn hình ảnh;Tai=Nghe tiếng hát;Mũi=Ngửi mùi thơm
 O|➕|Sắp xếp các bước khi em làm một phép tính|Đọc đề bài>Tính trong đầu>Viết kết quả|Thu nhận, xử lí rồi đưa ra kết quả.
+# Câu hỏi theo đề cương học kì I
+M|🧠|Bộ phận nào là trung tâm xử lí thông tin để đưa ra quyết định?|Bộ não|Trái tim|Tay chân|Bộ não xử lí và điều khiển.
+O|🔄|Sắp xếp quá trình xử lí thông tin của con người|Thu nhận thông tin>Xử lí thông tin>Quyết định|Thu nhận trước, quyết định sau.
+M|🍳|Nhấn nút (+) trên bếp từ để tăng nhiệt thể hiện điều gì?|Bếp nhận thông tin, xử lí và tăng mức nhiệt|Bếp tự sinh nhiệt không cần ai|Người chỉnh điện bên trong nguồn|Bếp cũng tiếp nhận và xử lí thông tin.
 
 #3|1|1|Máy tính và em
 M|🖥️|Bộ phận nào của máy tính dùng để hiển thị hình ảnh?|Màn hình|Bàn phím|Chuột|Thân máy|Màn hình giống như chiếc tivi nhỏ của máy tính.
@@ -26,6 +34,11 @@ M|⌨️|Em dùng thiết bị nào để gõ chữ?|Bàn phím|Màn hình|Loa|T
 T|📱|Máy tính bảng và điện thoại thông minh cũng là máy tính.|D|Chúng cũng nhận và xử lí thông tin như máy tính.
 G|🔗|Nối thiết bị với công việc|Màn hình=Hiển thị;Bàn phím=Gõ chữ;Chuột=Trỏ và chọn;Loa=Phát âm thanh
 M|📦|Bộ phận nào được coi là "bộ não" điều khiển máy tính để bàn?|Thân máy|Màn hình|Bàn di chuột|Dây điện|Bộ xử lí nằm bên trong thân máy.
+# Câu hỏi theo đề cương học kì I
+M|🖥️|Máy tính để bàn thường gồm các bộ phận cơ bản nào?|Màn hình, thân máy, bàn phím, chuột|Màn hình, máy in, loa, bàn phím|Thân máy, bàn phím, máy chiếu, chuột|4 bộ phận cơ bản.
+M|💻|Trên laptop, vùng nào thay cho chuột rời?|Vùng cảm ứng chuột|Màn hình hiển thị|Bàn phím số|Chạm ngón tay lên vùng này để điều khiển.
+M|📱|Điện thoại, máy tính bảng nhận thông tin thay bàn phím và chuột nhờ gì?|Màn hình cảm ứng|Thân máy siêu mỏng|Loa lớn|Em chạm trực tiếp lên màn hình.
+G|🔗|Nối bộ phận máy tính với chức năng|Màn hình=Hiển thị kết quả làm việc;Thân máy=Chứa bộ xử lí, điều khiển mọi hoạt động;Bàn phím=Gửi văn bản vào máy khi gõ;Chuột=Điều khiển máy thuận tiện, nhanh
 
 #4|1|1|Làm việc với máy tính
 T|🪑|Ngồi thẳng lưng khi dùng máy tính là đúng tư thế.|D|Ngồi thẳng giúp em không bị đau lưng, mỏi cổ.
@@ -33,6 +46,16 @@ T|👀|Nhìn sát vào màn hình sẽ tốt cho mắt.|S|Mắt nên cách màn 
 T|💧|Em có thể chạm tay ướt vào ổ cắm điện của máy tính.|S|Tay ướt chạm vào điện rất nguy hiểm.
 O|⏻|Sắp xếp các bước tắt máy tính đúng cách (Windows)|Đóng các phần mềm đang mở>Nháy chuột vào nút Start>Chọn Power>Chọn Shut down|Tắt đúng cách giúp máy bền và không mất dữ liệu.
 G|🖱️|Nối thao tác chuột với mô tả|Nháy chuột=Nhấn nút trái một lần;Nháy đúp chuột=Nhấn nút trái hai lần nhanh;Kéo thả chuột=Giữ nút trái rồi di chuyển
+# Câu hỏi theo đề cương học kì I
+M|📏|Khoảng cách hợp lí giữa mắt và màn hình là bao nhiêu?|50 đến 80 cm|10 đến 20 cm|1 đến 2 mét|Không quá gần, không quá xa.
+M|🪑|Ngồi đúng tư thế giúp tránh bệnh nào?|Cận thị và vẹo cột sống|Đau tai và ù tai|Đau răng|Tư thế đúng bảo vệ mắt và lưng.
+M|🖱️|Chuột máy tính thường có các nút cơ bản nào?|Nút trái, nút phải, nút cuộn|Nút nguồn, âm lượng, Home|Nút tiến, lùi, giữa|Ba phần chính của chuột.
+M|☝️|Nhấn nhanh nút trái chuột hai lần liên tiếp là thao tác gì?|Nháy đúp chuột|Nháy chuột|Kéo thả chuột|Hai lần liên tiếp là nháy đúp.
+M|🔘|Ngoài cắm điện và bật thân máy, để bật màn hình cần làm gì?|Nhấn nút công tắc trên màn hình|Gõ bàn phím|Nhấn đỉnh thân máy|Màn hình có công tắc riêng.
+M|🔌|Câu nào đúng về an toàn điện khi dùng máy tính?|Báo người lớn khi thấy dây hở hoặc phích lỏng|Được cắm rút dây khi tay ướt|Vừa ăn uống vừa dùng máy cạnh nguồn điện|Phát hiện nguy hiểm thì báo người lớn.
+M|⏻|Thao tác nào SAI khi tắt máy tính?|Nhấn công tắc ngắt nguồn đột ngột|Chọn Start, Power, Shut down|Đóng phần mềm trước khi tắt|Ngắt đột ngột dễ hỏng máy.
+M|⚡|Ở phòng máy, em thấy dây nguồn lỏng, điện chập chờn. Em làm gì?|Dừng dùng và báo ngay thầy cô|Tự quấn băng dính|Chạm thử xem có giật không|Không tự sửa điện.
+G|🖱️|Nối thao tác chuột với tác dụng|Nháy chuột=Chọn một biểu tượng;Nháy đúp chuột=Mở phần mềm hoặc thư mục;Kéo thả chuột=Đưa biểu tượng đến vị trí mới;Nháy nút phải=Mở bảng chọn lệnh nhanh
 
 #5|1|1|Sử dụng bàn phím
 M|⌨️|Hai phím có gai trên hàng phím cơ sở là|F và J|A và L|D và K|G và H|Gai trên phím F và J giúp em đặt tay đúng chỗ.
@@ -40,6 +63,10 @@ M|✋|Hàng phím nào có các phím A, S, D, F?|Hàng phím cơ sở|Hàng ph�
 M|␣|Phím dài nhất dùng để gõ dấu cách là|Phím cách (Space)|Phím Enter|Phím Shift|Phím Tab|Phím cách nằm dưới cùng và gõ bằng ngón cái.
 G|🔗|Nối hàng phím với các phím của nó|Hàng trên=Q W E R;Hàng cơ sở=A S D F;Hàng dưới=Z X C V;Hàng số=1 2 3 4
 T|🖐️|Khi gõ xong một phím, em nên đưa ngón tay về hàng phím cơ sở.|D|Như vậy em gõ nhanh và đúng hơn.
+# Câu hỏi theo đề cương học kì I
+M|⌨️|Khu vực chính của bàn phím gồm mấy hàng phím?|5 hàng phím|3 hàng phím|4 hàng phím|Hàng số, hàng trên, cơ sở, dưới và hàng có phím cách.
+M|🖐️|Vì sao gõ xong cần đưa tay về hàng phím cơ sở?|Gõ nhanh, đúng và tạo thói quen gõ 10 ngón|Để bàn phím không hỏng|Vì phím hàng khác không dùng được|Đó là vị trí xuất phát.
+M|👈|Ngón trỏ trái đang đặt nhầm ở phím G. Em nên làm gì?|Đưa ngón trỏ trái về phím F có gờ|Cứ gõ tiếp ở vị trí sai|Chuyển sang gõ một ngón|Phím F có gờ để nhận biết.
 
 #6|1|2|Khám phá thông tin trên Internet
 M|🌐|Mạng nối các máy tính trên khắp thế giới gọi là|Internet|Tivi|Đài radio|Điện thoại bàn|Internet là mạng máy tính toàn cầu.
@@ -47,6 +74,12 @@ M|🔎|Em có thể làm gì trên Internet?|Xem dự báo thời tiết|Nấu c
 T|⚠️|Mọi thông tin trên Internet đều phù hợp với trẻ em.|S|Có thông tin không phù hợp, em cần người lớn hướng dẫn.
 T|👨‍👩‍👧|Gặp trang web lạ, em nên hỏi bố mẹ hoặc thầy cô.|D|Người lớn sẽ giúp em tránh nguy hiểm.
 O|🧭|Sắp xếp các bước xem một trang web|Mở trình duyệt>Gõ địa chỉ trang web>Nhấn phím Enter>Xem thông tin|Trình duyệt giúp em vào các trang web.
+# Câu hỏi theo đề cương học kì I
+M|🌐|Internet được ví là gì?|Kho thông tin khổng lồ, cập nhật thường xuyên|Trò chơi điện tử lớn nhất|Một thiết bị phần cứng|Internet có rất nhiều thông tin.
+M|👨‍👩‍👧|Học sinh lớp 3 dùng Internet cần lưu ý gì nhất?|Được bố mẹ, thầy cô cho phép và hướng dẫn|Xem gì cũng được|Chỉ dùng ban đêm|Không phải thông tin nào cũng phù hợp.
+M|📧|Minh muốn gửi tệp bài vẽ cho bạn. Cách nào an toàn nhất?|Nhờ người lớn gửi qua thư điện tử hoặc thiết bị lưu trữ|Đăng thông tin và mật khẩu lên mạng|Tự dùng tài khoản người lớn nhắn người lạ|Luôn nhờ người lớn giúp.
+M|🕵️|Người lạ trên mạng xin họ tên, địa chỉ, số của bố mẹ. Em làm gì?|Không cung cấp và báo bố mẹ|Trả lời đầy đủ|Chỉ cho số điện thoại|Không đưa thông tin cá nhân cho người lạ.
+M|✏️|"... là kho thông tin khổng lồ kết nối hàng triệu máy tính."|Internet|Sơ đồ hình cây|Bộ não|Đó là Internet.
 
 #7|1|3|Sắp xếp để dễ tìm
 T|📚|Sắp xếp đồ vật gọn gàng giúp tìm nhanh hơn.|D|Đồ để đúng chỗ thì dễ tìm.
@@ -54,6 +87,10 @@ M|👕|Cách nào giúp em tìm tất nhanh nhất?|Để tất vào một ngăn
 M|📚|Trên giá có sách Toán, sách Tiếng Việt, truyện tranh. Nên sắp xếp thế nào?|Theo từng loại sách|Để lộn xộn|Để xuống sàn|Cất vào tủ lạnh|Xếp theo loại giúp tìm đúng sách.
 G|🔗|Nối đồ vật với nơi cất phù hợp|Quyển vở=Cặp sách;Quần áo=Tủ quần áo;Bát đũa=Chạn bát
 O|📖|Sắp xếp các số trang từ nhỏ đến lớn|Trang 3>Trang 8>Trang 12>Trang 20|Sắp theo thứ tự giúp tra cứu nhanh.
+# Câu hỏi theo đề cương học kì I
+M|📦|Xếp đồ vật, dữ liệu vào nhóm có chung đặc điểm gọi là gì?|Sắp xếp|Xử lí thông tin|Tìm kiếm|Phân nhóm chính là sắp xếp.
+M|🎯|Sắp xếp đồ đạc, dữ liệu hợp lí có lợi gì?|Tìm kiếm nhanh và dễ hơn|Máy chạy nhanh gấp nhiều lần|Đồ không bao giờ cũ|Gọn gàng thì dễ tìm.
+M|🏖️|Ảnh đi biển của An nằm lộn xộn trên màn hình nền. An nên làm gì?|Tạo thư mục "Anh gia dinh" rồi chuyển ảnh vào|Xoá hết ảnh|Đổi tên thành số 1, số 2|Gom ảnh vào một thư mục.
 
 #8|1|3|Sơ đồ hình cây
 M|🌳|Sơ đồ hình cây giúp em|Tổ chức thông tin rõ ràng|Trồng cây|Vẽ tranh phong cảnh|Đếm lá|Sơ đồ hình cây chia thông tin thành các nhánh.
@@ -61,6 +98,12 @@ M|💽|Trong máy tính, thông tin được lưu trong|Tệp và thư mục|Ng�
 T|📁|Một thư mục có thể chứa thư mục con và tệp.|D|Nhờ vậy ta sắp xếp được nhiều tầng.
 T|📄|Một tệp có thể chứa được thư mục bên trong.|S|Chỉ thư mục mới chứa được thư mục và tệp.
 G|🔗|Nối tên với loại phù hợp|Ổ đĩa D:=Nơi lớn nhất chứa thư mục;Thư mục Lớp 3=Nơi chứa các tệp;bai_tho.docx=Một tệp văn bản
+# Câu hỏi theo đề cương học kì I
+M|📚|Tệp được xếp vào thư mục giống như sách vở xếp vào đâu?|Ngăn tủ, giá sách|Cặp đi học|Ngăn bàn|Thư mục như ngăn tủ chứa đồ.
+M|💽|Ổ đĩa C:, D: trong cây thư mục còn gọi là gì?|Thư mục gốc|Thư mục con|Tệp tin|Cây thư mục bắt đầu từ ổ đĩa.
+M|🌳|Sơ đồ hình cây bắt đầu từ đâu rồi phân nhánh?|Từ phần "Gốc"|Từ phần "Lá"|Từ phần "Ngọn"|Đi từ gốc đến cành, lá.
+M|📁|Thư mục "Truyện tranh" chứa thư mục con "Do-re-mon" nghĩa là gì?|"Do-re-mon" nằm trong "Truyện tranh"|"Truyện tranh" nằm trong "Do-re-mon"|Hai thư mục ở hai ổ đĩa|Con nằm trong mẹ.
+M|✏️|"Để tổ chức thông tin trực quan, người ta dùng ... với các nhánh và lá."|sơ đồ hình cây|bộ não|Internet|Sơ đồ hình cây.
 
 #9|1|3|Thực hành với tệp và thư mục
 M|📁|Biểu tượng thư mục thường có màu gì trong Windows?|Màu vàng|Màu đen|Màu đỏ|Màu tím|Thư mục thường là hình cặp giấy màu vàng.
@@ -68,6 +111,10 @@ M|🖱️|Để mở một thư mục, em thường|Nháy đúp chuột vào th�
 O|🆕|Sắp xếp các bước tạo thư mục mới|Nháy nút phải chuột vào chỗ trống>Chọn New>Chọn Folder>Gõ tên rồi nhấn Enter|Đặt tên dễ nhớ để tìm lại nhanh.
 T|🗑️|Em có thể tuỳ ý xoá thư mục của người khác.|S|Không được xoá dữ liệu khi chưa được phép.
 M|✏️|Muốn đổi tên thư mục, em chọn lệnh|Rename|Delete|Copy|Print|Rename nghĩa là đổi tên.
+# Câu hỏi theo đề cương học kì I
+M|💾|Thông tin được lưu lâu dài trong máy tính thành gì?|Tệp (File)|Cửa sổ|Bàn phím|Mỗi tệp chứa thông tin.
+M|❌|Phát biểu nào về thư mục là SAI?|Hai thư mục con trong cùng thư mục mẹ được trùng tên hoàn toàn|Một thư mục chứa được nhiều tệp và thư mục con|Thư mục có tên và biểu tượng màu vàng|Cùng một nơi không được trùng tên.
+M|🆕|Muốn tạo thư mục "Toan_3" trong ổ D:, bước đầu làm gì?|Nháy chọn ổ D: rồi chọn New folder ở dải lệnh Home|Nháy đúp nút Shut down|Nhấn phím Delete|Chọn nơi tạo trước.
 
 #10|2|4|Bảo vệ thông tin khi dùng máy tính
 T|🔒|Em nên giữ bí mật mật khẩu của mình.|D|Lộ mật khẩu, người khác có thể lấy thông tin của em.

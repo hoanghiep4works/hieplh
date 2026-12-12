@@ -1,6 +1,6 @@
-# Tin Học Nhí
+# Vui Học Nhí
 
-Ứng dụng Flutter (Android) ôn luyện Tin học lớp 3, 4, 5. Chạy offline, không cần đăng nhập.
+Ứng dụng Flutter (Android) ôn luyện Tin học và Công nghệ lớp 3, 4, 5. Chạy offline, không cần đăng nhập.
 
 ## Lấy file APK
 
@@ -23,13 +23,13 @@ Cài Flutter và Android Studio, sau đó trong thư mục dự án:
     flutter build apk --release
 
 ## Sửa / thêm câu hỏi
-Mở `assets/data/lop3.txt`, `lop4.txt`, `lop5.txt`. Mỗi dòng một câu, các cột cách nhau bằng `|`.
+Tin học: `assets/data/lop3.txt`, `lop4.txt`, `lop5.txt`. Công nghệ: `cn3.txt`, `cn4.txt`, `cn5.txt`. Mỗi dòng một câu, các cột cách nhau bằng `|`.
 
 | Dòng | Cách ghi |
 |---|---|
 | Chủ đề | `@số|Tên chủ đề` |
 | Bài học | `#số bài|học kì|chủ đề|Tên bài` |
-| Trắc nghiệm | `M|biểu tượng|Câu hỏi|Đáp án ĐÚNG|Sai 1|Sai 2|Sai 3|Giải thích` |
+| Trắc nghiệm (2-4 đáp án) | `M|biểu tượng|Câu hỏi|Đáp án ĐÚNG|Sai 1|Sai 2|Sai 3|Giải thích` |
 | Đúng / Sai | `T|biểu tượng|Câu hỏi|D hoặc S|Giải thích` |
 | Nối cặp | `G|biểu tượng|Yêu cầu|trái=phải;trái=phải` |
 | Sắp xếp | `O|biểu tượng|Yêu cầu|bước 1>bước 2>bước 3|Giải thích` |

@@ -1,0 +1,57 @@
+# CÔNG NGHỆ LỚP 4 - theo đề cương học kì I, 2026-2027 (cách ghi: xem README.md)
+@1|Hoa và cây cảnh
+
+#1|1|1|Lợi ích của hoa, cây cảnh
+M|🏡|Hoa và cây cảnh được dùng trang trí ở đâu?|Nhà ở, trường học, công viên, văn phòng|Chỉ trong phòng ngủ kín cửa|Chỉ ở rừng tự nhiên|Chỉ ở kho chứa hàng|Nhiều nơi đều trang trí được.
+M|🌙|Ban đêm, đa số hoa và cây cảnh có hiện tượng gì?|Hấp thụ oxygen, thải ra carbon dioxide|Thải ra oxygen, hấp thụ carbon dioxide|Không hô hấp, không quang hợp|Chỉ hấp thụ nitrogen|Ban đêm cây hô hấp.
+M|🛏️|Vì sao không nên để nhiều cây trong phòng ngủ đóng kín vào ban đêm?|Cây hút oxygen, thải carbon dioxide làm thiếu dưỡng khí|Mùi quá thơm làm mất ngủ|Cây làm phòng ẩm mốc|Cây thu hút côn trùng|Phòng kín sẽ thiếu oxygen.
+M|🍃|Khi quang hợp, cây lấy khí gì từ không khí?|Carbon dioxide|Oxygen|Nitrogen|Hydrogen|Cây lấy carbon dioxide.
+M|🌬️|Quang hợp của cây tạo ra khí gì cho con người?|Oxygen|Carbon dioxide|Hydrogen|Methane|Oxygen cần cho hô hấp.
+M|💐|Ngày 8/3, 20/11, sinh nhật, người ta tặng hoa để làm gì?|Chúc mừng, bày tỏ tình cảm|Trang trí lớp bớt trống|Làm thức ăn gia súc|Làm giấy viết|Tặng hoa để thể hiện tình cảm.
+G|✏️|Điền từ vào chỗ trống: trang trí bằng cây giúp con người gần gũi với (1); cây hút khí độc cho không khí (2); quang hợp tạo khí (3); trưng cành đào, cành mai ngày Tết là nét đẹp (4)|(1)=thiên nhiên;(2)=trong lành;(3)=oxygen;(4)=văn hoá
+T|🏭|Nhiều loại cây cảnh có khả năng hấp thụ khí độc và mùi hôi.|D|Cây như một "nhà máy lọc không khí" tự nhiên.
+
+#2|1|1|Một số loại hoa, cây cảnh phổ biến
+M|🪴|Nhóm cây cảnh nào giúp làm sạch không khí trong nhà?|Lưỡi hổ, lan ý, kim tiền, ngọc ngân|Hoa hồng, hoa đào, hoa mai|Bắp cải, su hào, xà lách|Lúa, ngô, khoai lang|Đây là các cây cảnh lọc không khí.
+M|🌹|Đặc điểm nhận biết cây hoa hồng là gì?|Thân có gai, lá mép răng cưa, hoa nhiều màu và thơm|Sống dưới nước, lá to tròn|Thân gỗ lớn trên núi, không có lá|Thân leo, không gai, hoa chỉ màu tím|Hoa hồng có gai và lá răng cưa.
+M|🌸|Hoa đào được trồng nhiều ở đâu, nở mùa nào?|Miền Bắc, mùa xuân|Miền Nam, mùa thu|Miền Trung, mùa đông|Tây Nguyên, mùa hạ|Đào gắn với Tết miền Bắc.
+M|🌼|Hoa mai được trưng nhiều dịp Tết ở miền nào?|Miền Nam|Miền Bắc|Miền Trung|Vùng núi Tây Bắc|Mai gắn với Tết miền Nam.
+M|🪷|Cây hoa sen sống ở đâu, thường nở mùa nào?|Sống dưới nước, nở mùa hè|Trên cạn, ưa khô hạn|Bám trên thân cây trong rừng|Trên đồi cát ven biển|Sen mọc ở đầm, ao, hồ.
+M|🪵|Đâu KHÔNG đúng về công dụng các bộ phận cây sen?|Thân gỗ của sen dùng làm bàn ghế|Hạt sen, ngó sen làm món ăn|Cánh và nhị hoa thơm, làm cảnh|Củ sen nấu canh hoặc làm mứt|Cây sen không có thân gỗ.
+G|🔗|Nối cây với đặc điểm|Cây lưỡi hổ=Lọc không khí, lá nhọn có vằn;Cây hoa hồng=Thân có gai, lá răng cưa;Cây hoa sen=Sống dưới nước, nở mùa hè;Cây trạng nguyên=Lá ngọn đỏ rực, trưng dịp lễ
+
+#3|1|1|Vật liệu và dụng cụ trồng cây trong chậu
+M|🕳️|Đáy chậu trồng cây cần có gì?|Lỗ thoát nước để tránh ngập úng|Quai xách bằng sắt|Bóng đèn chiếu sáng|Bánh xe tự chạy|Thừa nước sẽ làm úng rễ.
+M|🏺|Chậu trồng cây có thể làm từ chất liệu nào?|Gốm, sứ, nhựa, xi măng|Giấy báo và vải vụn|Thuỷ tinh mỏng dễ vỡ|Bìa các-tông chưa chống thấm|Chậu cần bền và chịu nước.
+M|🥥|Giá thể trồng cây trong chậu thường làm từ gì?|Xơ dừa, trấu hun, mùn cưa, than bùn hoặc hỗn hợp|Sắt thép, nhôm đồng|Nhựa không thấm nước|Đá cuội lớn|Giá thể cần giữ ẩm và thoáng.
+M|🪏|Dụng cụ nào dùng để xới đất, múc giá thể?|Xẻng nhỏ|Bình tưới cây|Găng tay|Kéo cắt cành|Xẻng nhỏ để xới và múc.
+M|💦|Bình phun sương thường dùng lúc nào?|Tưới nhẹ lên giá thể sau khi gieo hạt|Bón phân hạt lớn|Đào hố ở vườn|Xới đáy chậu|Phun sương không làm trôi hạt.
+G|🔗|Nối giá thể với mô tả|Xơ dừa=Từ phần xơ của quả dừa;Trấu hun=Vỏ hạt lúa đốt thành than;Mùn cưa=Vụn gỗ xay nhỏ;Giá thể hỗn hợp=Phối trộn nhiều thành phần
+G|🧰|Nối dụng cụ với công dụng|Xẻng nhỏ=Múc giá thể, xới đất;Bình tưới cây=Tưới nước đều cho cây;Găng làm vườn=Bảo vệ tay;Bình xịt phun sương=Phun sương cho hạt mới gieo
+
+#4|1|1|Gieo hạt hoa, cây cảnh trong chậu
+M|1️⃣|Bước đầu tiên khi gieo hạt trong chậu là gì?|Chuẩn bị vật liệu, vật dụng, dụng cụ|Gieo hạt vào chậu|Tưới ngập chậu|Lấp giá thể dày|Chuẩn bị đủ rồi mới làm.
+M|♨️|Trước khi gieo, hạt thường được xử lí thế nào?|Ngâm nước ấm (2 sôi, 3 lạnh) từ 2 đến 5 giờ|Phơi nắng gắt 3 ngày|Cho vào ngăn đá|Ngâm nước muối đặc qua đêm|Nước ấm giúp hạt nảy mầm tốt.
+M|🌱|Sau khi gieo, lấp hạt thế nào?|Lấp kín bằng một lớp giá thể mỏng|Không lấp|Nén thật chặt và sâu|Phủ ni-lông kín mặt chậu|Lớp mỏng giữ ẩm mà hạt vẫn mọc được.
+M|✅|Yêu cầu sau khi gieo hạt là gì?|Giá thể cách miệng chậu 2 đến 5 cm, đủ ẩm, hạt được lấp kín|Giá thể đầy tràn, hạt lộ ra|Không tưới trong tuần đầu|Giá thể chỉ dưới 1 cm ở đáy|Đủ giá thể, đủ ẩm, kín hạt.
+M|⏳|Ngâm hạt giống trong nước ấm khoảng bao lâu?|Từ 2 đến 5 giờ|Từ 2 đến 5 phút|Từ 2 đến 5 ngày|Từ 2 đến 5 tuần|Ngâm vài giờ là đủ.
+O|🔢|Sắp xếp các bước gieo hạt hoa trong chậu|Chuẩn bị vật liệu, dụng cụ>Cho giá thể vào chậu>Gieo hạt và lấp kín>Tưới nhẹ nước|Theo đúng quy trình 4 bước.
+
+#5|1|1|Trồng hoa, cây cảnh trong chậu
+M|2️⃣|Bước thứ hai khi trồng cây con vào chậu là gì?|Đậy bớt lỗ thoát nước bằng lưới nhỏ hoặc sỏi|Trồng cây vào giữa chậu|Bón phân đạm ngay|Tưới đầy nước vào chậu rỗng|Để giá thể không lọt qua lỗ.
+M|🌿|Đặt cây con vào chậu thế nào cho đúng?|Đặt thẳng giữa chậu, lấp kín rễ, ấn nhẹ quanh gốc|Đặt nằm ngang sát miệng chậu|Cắt hết rễ rồi trồng|Đặt sát thành chậu, hở rễ|Cây thẳng, chắc gốc.
+M|✅|Yêu cầu sau khi trồng cây vào chậu là gì?|Giá thể kín rễ, cách miệng chậu 2 đến 5 cm, cây chắc, đủ ẩm|Cây lỏng lẻo dễ đổ|Nước ngập cả thân|Giá thể tràn miệng chậu|Cây đứng vững và đủ ẩm.
+M|📏|Vì sao chỉ cho giá thể cách miệng chậu 2 đến 5 cm?|Để tưới không bị tràn và giá thể không trôi|Để tiết kiệm chậu|Để cây không thấy nắng|Để hạt không nảy mầm|Khoảng trống giữ nước khi tưới.
+O|🔢|Sắp xếp các bước trồng cây con vào chậu|Chuẩn bị vật liệu, dụng cụ>Đậy bớt lỗ thoát nước>Cho giá thể vừa đủ vào chậu>Đặt cây thẳng, thêm giá thể, ấn nhẹ gốc>Tưới nhẹ quanh gốc|Đúng quy trình 5 bước.
+O|♻️|Sắp xếp các bước làm chậu cây từ chai nhựa|Rửa sạch, cắt đôi chai>Đục lỗ thoát nước ở đáy>Trang trí thân chai>Cho giá thể và trồng cây|Tái chế giúp bảo vệ môi trường.
+
+#6|1|1|Chăm sóc hoa, cây cảnh trong chậu
+M|🥀|Lá nhạt màu, thân vươn dài, yếu ớt là do đâu?|Cây thiếu ánh sáng|Cây thừa ánh sáng|Bón nhiều phân hữu cơ|Tưới đúng định kì|Thiếu sáng cây quang hợp kém.
+M|🔥|Ánh sáng quá mạnh chiếu liên tục, cây trong nhà có thể bị gì?|Lá vàng hoặc cháy lá|Xanh tốt không bao giờ héo|Đổi sang màu xanh dương|Thân dài và mềm yếu|Nắng gắt làm cháy lá.
+M|🚫|Đâu KHÔNG phải việc chăm sóc cây trong chậu?|Đặt chậu trong tối hoàn toàn|Tưới nước, đảm bảo ánh sáng|Bón phân, cắt tỉa, bắt sâu|Bảo vệ cây khỏi ốc sên, vật nuôi|Cây cần ánh sáng.
+M|✂️|Cắt tỉa lá úa, hoa tàn, bắt sâu có lợi gì?|Cây tươi đẹp, phát triển tốt, phòng sâu bệnh|Cây ngừng lớn để tiết kiệm nước|Thân cao gấp đôi|Lá không cần quang hợp|Giúp cây khoẻ.
+M|🧪|Cách bón phân phổ biến cho cây trong chậu là gì?|Bón quanh gốc, pha nước tưới gốc hoặc phun lên lá|Rắc phân khô lên lá lúc trưa nắng|Pha nước sôi rồi tưới gốc|Rắc đầy lên cánh hoa|Bón đúng cách để cây không bị hại.
+M|🧹|Sau khi thực hành trồng cây, em cần làm gì?|Thu dọn dụng cụ, vệ sinh chỗ làm và rửa tay|Vứt dụng cụ ra sân|Để đất vương trên bàn|Cất dụng cụ còn dính bùn|Giữ vệ sinh sạch sẽ.
+G|🔗|Nối việc chăm sóc với mục đích|Tưới nước định kì=Giúp cây duy trì sự sống;Bón phân đúng cách=Cung cấp chất dinh dưỡng;Cắt tỉa hoa tàn, lá úa=Giữ cây đẹp, ngừa sâu bệnh lây;Bắt sâu, làm cỏ=Loại bỏ tác nhân gây hại
+M|🪟|Cây trong góc phòng bị vàng lá, thân vươn dài. Em nên làm gì?|Chuyển chậu ra nơi có ánh sáng dịu gần cửa sổ|Đặt vào tủ cho mát|Cắt hết lá|Tưới ngập chậu|Cây đang thiếu ánh sáng.
+M|☀️|Cây cần đủ gì để quang hợp, nếu thiếu sẽ yếu và nhạt màu?|Ánh sáng|Tiếng nhạc|Bóng tối|Gió mạnh|Ánh sáng giúp cây quang hợp.

@@ -12,6 +12,14 @@ M|🎨|Muốn vẽ một tấm thiệp, em dùng|Phần mềm đồ hoạ|Phần
 G|🔗|Nối việc cần làm với phần mềm|Soạn đơn=Word;Thuyết trình=PowerPoint;Lập trình trò chơi=Scratch;Tìm thông tin=Trình duyệt
 T|⏰|Dùng máy tính quá lâu có thể hại mắt và cột sống.|D|Em nên nghỉ giữa giờ và vận động.
 T|🤖|Máy tính tự làm được mọi việc mà không cần con người.|S|Con người điều khiển máy tính bằng lệnh.
+# Câu hỏi theo đề cương học kì I
+M|🔤|Phần mềm nào giúp dịch từ tiếng Anh sang tiếng Việt?|Google Translate|Scratch|Kids Games Learning Science|Microsoft Paint|Google Translate là công cụ dịch.
+M|🐭|Điều khiển chuột trong trò chơi Mê cung bằng phím nào?|Các phím mũi tên|Các phím số|Phím F1 đến F12|Các phím chữ cái|Mũi tên chỉ hướng đi.
+M|✋|Nên dùng ngón nào của tay phải để nhấn phím mũi tên?|Ngón trỏ, giữa, áp út|Ngón cái, trỏ, giữa|Ngón giữa, áp út, út|Ngón cái, áp út, út|Ba ngón đặt trên ba phím.
+M|🤝|Việc nào là dùng máy tính để hợp tác với bạn?|Thảo luận nhóm qua Zoom hoặc Google Meet|Nghe nhạc, xem phim|Tự luyện gõ ở nhà|Chơi một mình|Hợp tác là cùng làm với nhau.
+M|📚|Nhóm An làm truyện tranh số bằng cách nào?|Dùng phần mềm trình chiếu hoặc đồ hoạ vẽ, viết thoại và lưu tệp|Chỉ gọi điện hỏi ý kiến|Luyện gõ thật nhanh|Tắt máy sau khi bàn|Phần mềm giúp tạo sản phẩm số.
+G|🔗|Nối hoạt động với ví dụ|Học tập=Dịch từ bằng Google Translate;Trao đổi thông tin=Gửi thư điện tử, gọi video;Hợp tác với bạn=Thảo luận nhóm qua Zoom, Teams;Tạo sản phẩm số=Lập trình trò chơi Scratch
+G|✏️|Máy tính giúp em học tập, (1), trao đổi, hợp tác và tạo ra (2). Dùng máy tính (3) em làm được nhiều việc|(1)=giải trí;(2)=sản phẩm số;(3)=thành thạo
 
 #2|1|2|Tìm kiếm thông tin trên website
 M|🔎|Ô tìm kiếm trên website dùng để|Gõ từ khoá cần tìm|Vẽ hình|Tắt trang|Đổi mật khẩu máy|Nhiều trang web có ô tìm kiếm riêng.
@@ -19,6 +27,13 @@ M|🔑|Muốn tìm bài về "rừng ngập mặn", từ khoá tốt nhất là|
 O|🧭|Sắp xếp các bước tìm bài viết trên một website|Truy cập website>Gõ từ khoá vào ô tìm kiếm>Nhấn Enter>Mở bài phù hợp|Đọc tiêu đề trước khi mở.
 M|📂|Các mục như "Khoa học", "Thể thao" trên website giúp em|Tìm thông tin theo chủ đề|Gõ chữ nhanh hơn|Tắt máy|In tiền|Danh mục phân loại bài viết.
 T|✅|Nên ưu tiên thông tin từ website đáng tin cậy.|D|Ví dụ trang của nhà trường, cơ quan nhà nước.
+# Câu hỏi theo đề cương học kì I
+M|🏠|Vào một website, trang nào hiện ra đầu tiên?|Trang chủ|Trang liên hệ|Trang tìm kiếm|Trang giới thiệu|Trang chủ là trang đầu.
+M|🔍|Nút tìm kiếm trên website thường có hình gì?|Kính lúp|Ngôi nhà|Bút chì|Lá thư|Kính lúp là tìm kiếm.
+M|⚽|Trên thieunien.vn, muốn đọc về bóng đá nên chọn chủ đề nào?|Thể thao|Chuyển động|Học đường|Giải trí|Bóng đá thuộc thể thao.
+M|💾|Muốn lưu ảnh trên web về máy, nháy phải vào ảnh rồi chọn gì?|Save image as...|Open image in new tab|Copy image address|Search image with Google|Save là lưu.
+O|🌐|Sắp xếp các bước tìm thông tin trên một website|Mở trình duyệt, nhập địa chỉ website>Nháy vào biểu tượng kính lúp>Nhập từ khoá vào ô tìm kiếm>Nhấn Enter để xem kết quả|Vào trang, mở ô tìm, gõ từ khoá.
+G|✏️|Vào website thì (1) hiện đầu tiên. Tìm thông tin theo các (2) hoặc dùng (3)|(1)=trang chủ;(2)=chủ đề;(3)=công cụ tìm kiếm
 
 #3|1|3|Tìm kiếm thông tin trong giải quyết vấn đề
 O|💡|Sắp xếp các bước giải quyết vấn đề bằng thông tin|Xác định vấn đề>Tìm kiếm thông tin>Chọn lọc thông tin>Giải quyết vấn đề|Biết rõ cần gì thì tìm mới đúng.
@@ -26,6 +41,15 @@ T|🧺|Cần chọn lọc thông tin sau khi tìm được.|D|Không phải thô
 M|🧳|Lớp em đi dã ngoại ngày mai. Thông tin nào cần tìm nhất?|Dự báo thời tiết|Giá một chiếc ô tô|Lịch sử chữ viết|Tên các hành tinh|Thời tiết giúp chuẩn bị trang phục, đồ dùng.
 M|⚖️|Hai trang web nói khác nhau về một điều. Em nên|Đối chiếu thêm nguồn đáng tin và hỏi thầy cô|Tin trang đẹp hơn|Chọn đại|Tin cả hai|Kiểm tra nhiều nguồn giúp tránh sai.
 T|📅|Thông tin cũ có thể không còn đúng ở hiện tại.|D|Em nên chú ý ngày đăng.
+# Câu hỏi theo đề cương học kì I
+M|❌|Phát biểu nào về thông tin trong giải quyết vấn đề là SAI?|Thông tin không có vai trò gì|Cần đưa ra quyết định|Cần thông tin để quyết định đúng|Tìm thông tin liên quan rất quan trọng|Thông tin rất cần thiết.
+M|👥|Làm việc nhóm, phân công thế nào hợp lí nhất?|Thảo luận và chia việc theo điểm mạnh|Bạn giỏi nhất làm hết|Mỗi bạn làm riêng rồi chọn|Bốc thăm, không hỏi ai|Phát huy điểm mạnh từng người.
+M|🧥|Vì sao kì nghỉ của Khoa ở Đà Lạt, Minh ở Úc không trọn vẹn?|Không tìm hiểu thời tiết nên chỉ mang đồ mùa hè|Mang quá nhiều áo ấm|Bị lạc đường|Quên máy ảnh|Thiếu thông tin thời tiết.
+M|⛰️|Đi Sa Pa có ông bà và em nhỏ, nên chọn điểm nào?|Nhà thờ đá và dạo quanh hồ Sa Pa|Leo đỉnh Phan Xi Păng|Lội suối thung lũng Mường Hoa|Đi xe máy vượt đèo Ô Quy Hồ|Chọn nơi gần, dễ đi.
+M|1️⃣|Để quyết định đúng, trước tiên cần làm gì?|Tìm và thu thập thông tin liên quan|Nhờ người làm hộ|Tắt máy nghỉ|Đoán ngẫu nhiên|Thông tin là cơ sở.
+G|🔗|Nối tình huống với thông tin cần thu thập|Chuẩn bị trang phục đi Đà Lạt=Thời tiết, nhiệt độ ở Đà Lạt;Chuẩn bị dã ngoại của lớp=Địa điểm, lịch trình, dự báo thời tiết;Nhờ mẹ mua bộ truyện=Giá, nơi bán, nội dung truyện
+G|✏️|Thông tin quan trọng trong (1). Chia việc theo (2) của mỗi người, ai cũng cần có (3)|(1)=giải quyết vấn đề;(2)=điểm mạnh;(3)=tinh thần trách nhiệm
+M|🎤|An viết hay, Minh vẽ đẹp, Khoa giỏi trình chiếu. Chia việc thế nào?|An viết nội dung, Minh lo hình ảnh, Khoa ghép trình chiếu|An vẽ, Minh ghép, Khoa nghỉ|Khoa làm hết|Ai cũng làm cả ba việc riêng|Chia theo điểm mạnh.
 
 #4|1|3|Cây thư mục
 M|🌳|Cây thư mục cho em biết|Cách các thư mục và tệp được sắp xếp|Giá máy tính|Tốc độ mạng|Màu màn hình|Cây thư mục thể hiện quan hệ cha, con.
@@ -33,6 +57,19 @@ T|📁|Thư mục nằm trong thư mục khác gọi là thư mục con.|D|Thư 
 M|🛣️|Đường dẫn D:\Lop5\Toan cho biết thư mục Toan nằm trong|Thư mục Lop5|Ổ đĩa C:|Thùng rác|Thư mục Van|Đọc đường dẫn từ trái sang phải.
 O|🗂️|Sắp xếp từ ngoài vào trong|Ổ đĩa D:>Thư mục HocTap>Thư mục TinHoc>Tệp bai1.docx|Đi từ ổ đĩa vào đến tệp.
 G|🔗|Nối phần mở rộng với loại tệp|.docx=Văn bản;.pptx=Trình chiếu;.jpg=Hình ảnh;.mp3=Âm thanh
+# Câu hỏi theo đề cương học kì I
+M|🔌|Vì sao cần chọn Eject trước khi rút USB?|Tránh hỏng USB và mất dữ liệu|Để USB xoá tệp rác|Để máy tắt nguồn|Để tăng dung lượng|Ngắt an toàn bảo vệ dữ liệu.
+M|🔍|Ô tìm kiếm trong File Explorer nằm ở đâu?|Góc trên, bên phải|Góc dưới, bên trái|Giữa thanh Taskbar|Góc trên, bên trái|Góc trên bên phải cửa sổ.
+M|🗂️|Có thể phân loại tệp theo tiêu chí nào?|Thời gian, nội dung, loại tệp, người sở hữu|Màu biểu tượng tệp|Cỡ chữ trong tên tệp|Bảng chữ cái ngược|Phân loại hợp lí giúp dễ tìm.
+M|🏷️|Vì sao nên đặt tên thư mục, tệp rõ ràng?|Dễ nhận biết nội dung, tìm nhanh, tiết kiệm thời gian|Máy chạy nhanh, không nhiễm virus|Tăng dung lượng ổ cứng|Tự sao lưu lên Internet|Tên gợi nhớ rất có ích.
+M|📂|Đang mở thư mục Anh-Bai-tap-nhom rồi tìm "Ho-Than-tho", máy tìm ở đâu?|Trong thư mục đó và các thư mục con|Cả ổ đĩa C:|Chỉ trên màn hình nền|Trên Internet|Tìm trong nơi đang mở.
+M|🎒|Cách tổ chức thư mục học tập lớp 3, 4, 5 của An hợp lí nhất?|An chứa 3 thư mục lớp, mỗi lớp có thư mục ảnh-video và văn bản|Để chung tất cả một thư mục|Lớp 3 chứa lớp 4, lớp 4 chứa lớp 5|Ba thư mục lớp ở nhiều ổ đĩa|Chia theo lớp rồi theo loại.
+O|⏏️|Sắp xếp các bước ngắt USB an toàn|Nháy mũi tên nhỏ góc dưới bên phải màn hình>Chọn biểu tượng USB, chọn Eject>Đợi thông báo "Safe To Remove Hardware" rồi rút|Đợi thông báo mới rút.
+G|🔗|Nối thành phần File Explorer với chức năng|Ô Search This PC=Nhập từ khoá cần tìm;Nháy đúp tên tệp kết quả=Mở nội dung tệp;Open file location=Mở thư mục chứa tệp
+G|✏️|Xếp tệp theo (1) hợp lí. Phân loại theo các (2). Tìm tệp bằng công cụ trong (3)|(1)=cấu trúc cây;(2)=tiêu chí;(3)=File Explorer
+M|🌳|Trong D:\Hoc-tap-lop-5\Tin-hoc, thư mục Tin-hoc là con của thư mục nào?|Hoc-tap-lop-5|Tieng-Viet|Hinh-anh|Downloads|Đọc đường dẫn từ trái sang.
+M|🖼️|Ảnh Hinh-anh-minh-hoa.jpg đang để lẫn ngoài. Nên sắp xếp thế nào?|Tạo thư mục Hinh-anh rồi chuyển ảnh vào|Xoá ảnh đi|Đổi tên thành .docx|Chuyển vào Recycle Bin|Phân loại cho gọn.
+G|✏️|Cần (1) và chia sẻ thông tin, gửi qua (2) hoặc dùng (3) như USB|(1)=hợp tác;(2)=mạng;(3)=thiết bị lưu trữ di động
 
 #5|1|4|Bản quyền nội dung thông tin
 M|©️|Ai là người có quyền với một bức tranh do bạn Lan vẽ?|Bạn Lan|Ai nhìn thấy trước|Người in tranh|Không ai cả|Người tạo ra sản phẩm là tác giả.
@@ -40,6 +77,18 @@ T|📸|Được tự ý đăng ảnh của bạn lên mạng mà không cần h�
 T|✍️|Khi dùng tranh, bài viết của người khác, em nên xin phép và ghi rõ nguồn.|D|Đó là tôn trọng bản quyền.
 M|💽|Hành vi nào vi phạm bản quyền?|Sao chép phần mềm lậu để dùng|Tự vẽ tranh|Tự viết truyện|Hát bài mình sáng tác|Sao chép không phép là vi phạm.
 G|🔗|Nối việc làm với nhận xét|Xin phép tác giả=Nên làm;Lấy bài người khác ghi tên mình=Không nên làm
+# Câu hỏi theo đề cương học kì I
+M|©️|Bản quyền nội dung thông tin là gì?|Quyền của tác giả cho phép hay không cho người khác dùng|Quyền ai cũng được sao chép, sửa|Quy định mọi thông tin đều miễn phí|Quyền người đọc xoá bài|Tác giả quyết định.
+M|❌|Phát biểu nào về nội dung thông tin là SAI?|Bắt buộc có đủ cả văn bản, hình ảnh và âm thanh|Tác giả được cho phép người khác dùng|Tác giả được từ chối cho dùng|Có thể là văn bản, hình ảnh, âm thanh|Không cần đủ cả ba.
+M|📰|Dùng bài thơ trên mạng không rõ tác giả, ghi nguồn thế nào?|Sưu tầm|Ghi tên em làm tác giả|Không ghi gì|Phỏng theo|Ghi "Sưu tầm".
+M|🤫|Hành vi nào vi phạm quyền riêng tư?|Đọc lén tin nhắn, nhật kí của bạn|Mượn sách khi bạn đồng ý|Xin phép trước khi chép tệp|Ghi tên tác giả khi trích dẫn|Không xem khi chưa được phép.
+M|📊|Nhóm Khoa lấy ảnh, văn bản từ thieunien.vn thì cần làm gì?|Dùng khi được phép, giữ đúng nội dung, ghi rõ nguồn|Sửa vài từ rồi ghi tên nhóm|Xoá chữ bản quyền trên ảnh|Nhận là do nhóm sáng tác|Tôn trọng bản quyền.
+G|🔗|Nối tình huống với cách ghi nguồn|Ảnh của tác giả Huỳnh Lãnh=Nguồn: Huỳnh Lãnh;Bài thơ không rõ tác giả=Sưu tầm;Kể lại dựa theo truyện Cây khế=Phỏng theo truyện Cây khế
+T|🎙️|Đọc thơ có nêu rõ tên tác giả là việc đáng ủng hộ.|D|Thể hiện sự tôn trọng tác giả.
+T|🎨|Lấy tranh bạn vẽ nộp dự thi dưới tên mình là chấp nhận được.|S|Đó là vi phạm bản quyền.
+G|✏️|(1) là quyền của tác giả. Dùng nội dung người khác cần xin phép và (2). Cần giữ gìn, (3) thông tin|(1)=bản quyền;(2)=ghi rõ nguồn;(3)=bảo mật
+M|📨|Nam thấy Lan quên đăng xuất thư và mở đọc. Em làm gì?|Nhắc Nam dừng lại và giúp Lan đăng xuất|Cùng đọc cho vui|Kể nội dung thư cho cả lớp|Mặc kệ|Thư là thông tin riêng tư.
+M|📝|Hùng chép bài văn mẫu rồi nói tự nghĩ ra. Em góp ý thế nào?|Bạn nên tự viết, nếu tham khảo thì ghi rõ nguồn|Khen bạn thông minh|Chép theo bạn|Bảo bạn đổi phông chữ|Trung thực và tôn trọng tác giả.
 
 #6|1|5|Định dạng kí tự và bố trí hình ảnh
 G|🔤|Nối lệnh định dạng với tác dụng|Bold=In đậm;Italic=In nghiêng;Underline=Gạch chân;Font=Chọn phông chữ
@@ -47,6 +96,13 @@ M|🖼️|Để chèn hình vào văn bản Word, em chọn|Insert rồi Picture
 M|📐|Muốn chữ bao quanh hình ảnh, em dùng lệnh|Wrap Text|Font Size|Save As|New|Wrap Text chọn cách chữ bao quanh ảnh.
 T|↔️|Có thể kéo nút ở góc hình để thay đổi kích thước.|D|Kéo ở góc giúp hình không bị méo.
 O|🔢|Sắp xếp các bước in đậm tiêu đề|Chọn tiêu đề>Mở thẻ Home>Nháy nút B|Chọn chữ trước khi định dạng.
+# Câu hỏi theo đề cương học kì I
+M|🔠|Lệnh phông, cỡ, kiểu, màu chữ nằm ở nhóm nào của dải Home?|Font|Clipboard|Paragraph|Styles|Nhóm Font.
+M|🅸|Nút nào định dạng chữ nghiêng?|I|B|U|A|I là Italic.
+M|🖼️|Muốn đổi cách bố trí ảnh, chọn ảnh rồi nháy nút nào bên cạnh?|Layout Options|Font Color|Save|Copy|Layout Options chỉnh chữ bao quanh ảnh.
+M|🖍️|Muốn định dạng tiêu đề, thao tác đầu tiên là gì?|Chọn (bôi đen) dòng tiêu đề|Lưu vào ổ D:|Chèn hình bên cạnh|Nhấn Enter|Chọn trước, định dạng sau.
+G|🔤|Nối lệnh nhóm Font với chức năng|Font=Chọn dạng chữ như Arial;Font Size=Chọn độ lớn chữ;Font Style=Chọn đậm, nghiêng, gạch chân;Font Color=Đổi màu chữ
+G|✏️|(1) giúp văn bản (2), dễ đọc. Đổi cách (3) như kiểu Square cho chữ quanh ảnh|(1)=định dạng kí tự;(2)=đẹp hơn;(3)=bố trí hình ảnh
 
 #7|1|5|Thực hành soạn thảo văn bản
 M|↔️|Phím tắt căn giữa đoạn văn là|Ctrl + E|Ctrl + L|Ctrl + R|Ctrl + J|E căn giữa trong Word.
@@ -54,6 +110,13 @@ G|📏|Nối phím tắt với kiểu căn lề|Ctrl + L=Căn trái;Ctrl + E=Că
 T|🔤|Sau dấu chấm, dấu phẩy nên gõ một dấu cách.|D|Dấu câu đứng sát chữ trước, cách chữ sau.
 M|📋|Muốn chép lại một câu nhiều lần cho nhanh, em dùng|Copy và Paste|Delete|Shut down|Zoom|Sao chép rồi dán giúp tiết kiệm thời gian.
 O|📰|Sắp xếp các bước làm một tờ báo tường trên Word|Gõ nội dung>Định dạng chữ>Chèn hình minh hoạ>Kiểm tra và lưu bài|Làm nội dung trước, trang trí sau.
+# Câu hỏi theo đề cương học kì I
+M|⌫|Gõ sai một kí tự bên trái con trỏ, nhấn phím nào để xoá?|Backspace|Enter|Shift|Phím cách|Backspace xoá bên trái.
+M|⇧|Không bật Caps Lock, gõ chữ hoa bằng cách nào?|Giữ Shift và gõ chữ|Giữ Ctrl và gõ chữ|Giữ Alt và gõ chữ|Giữ Delete và gõ chữ|Shift viết hoa.
+M|🎵|Bài hát có điệp khúc lặp lại, cách nào nhanh và ít sai?|Chọn điệp khúc, Copy rồi Paste|Gõ lại từng lần|Xoá điệp khúc đầu|Chèn ảnh chụp lời|Sao chép và dán.
+M|✂️|Muốn chuyển hai dòng tác giả lên sau tên bài hát, làm thế nào?|Chọn hai dòng, Cut, đặt con trỏ sau tên bài, Paste|Chọn hai dòng, Copy, dán sau tên bài|Đặt con trỏ, nhấn Delete, gõ lại|Cắt tên bài dán xuống cuối|Di chuyển dùng Cut và Paste.
+G|✏️|Sao chép nhấn (1), dán nhấn (2). Xoá kí tự bên phải con trỏ nhấn (3)|(1)=Ctrl + C;(2)=Ctrl + V;(3)=Delete
+M|🆚|Sao chép khác di chuyển đoạn văn thế nào?|Sao chép giữ đoạn gốc, di chuyển xoá ở chỗ cũ|Sao chép xoá đoạn gốc|Di chuyển tạo hai bản|Không khác gì|Cut là cắt đi.
 
 #8A|1|5|Làm quen với phần mềm đồ hoạ
 M|🖌️|Đâu là phần mềm đồ hoạ?|Paint|Word|Calculator|Excel|Paint giúp vẽ và tô màu.

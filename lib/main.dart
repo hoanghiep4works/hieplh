@@ -15,7 +15,7 @@ class TinHocNhiApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Tin Học Nhí',
+      title: 'Vui Học Nhí',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
