@@ -28,6 +28,7 @@ M|🖥️|Bộ phận nào của máy tính dùng để hiển thị hình ảnh
 M|⌨️|Em dùng thiết bị nào để gõ chữ?|Bàn phím|Màn hình|Loa|Tai nghe|Bàn phím có các phím chữ và số.
 T|📱|Máy tính bảng và điện thoại thông minh cũng là máy tính.|D|Chúng cũng nhận và xử lí thông tin như máy tính.
 G|🔗|Nối thiết bị với công việc|Màn hình=Hiển thị;Bàn phím=Gõ chữ;Chuột=Trỏ và chọn;Loa=Phát âm thanh
+G|🔗|Nối mỗi bộ phận của máy tính với các chức năng tương ứng|Màn hình=Hiển thị kết quả làm việc của máy tính;Bàn phím=Gửi tín hiệu và văn bản vào máy tính khi gõ các phím;Chuột máy tính=Giúp điều khiển máy tính thuận tiện và nhanh chóng;Thân máy=Chứa bộ xử lý, điều khiển mọi hoạt động của máy tính
 M|📦|Bộ phận nào được coi là "bộ não" điều khiển máy tính để bàn?|Thân máy|Màn hình|Bàn di chuột|Dây điện|Bộ xử lí nằm bên trong thân máy.
 
 #4|1|1|Làm việc với máy tính
