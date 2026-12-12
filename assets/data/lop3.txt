@@ -9,6 +9,9 @@
 #1|1|1|Thông tin và quyết định
 M|🚦|Em thấy đèn giao thông màu đỏ nên dừng lại. "Đèn đỏ" là gì?|Thông tin|Quyết định|Máy móc|Đồ chơi|Đèn đỏ cho em biết điều cần biết, đó là thông tin.
 M|☔|Trời sắp mưa nên em mang áo mưa. Đâu là quyết định?|Mang áo mưa|Trời sắp mưa|Mây đen|Gió to|Quyết định là việc em chọn làm sau khi có thông tin.
+M|ℹ️|Ba dạng thông tin thường gặp trong cuộc sống hằng ngày là gì?|Dạng chữ, dạng hình ảnh, dạng âm thanh|Dạng số, dạng văn bản, dạng hình vẽ|Dạng bảng, dạng sơ đồ, dạng chữ viết|Tất cả các đáp án trên|Ba dạng thông tin các em thường gặp trong cuộc sống là: Dạng chữ, dạng hình ảnh và dạng âm thanh.
+M|🤔|Bộ phận nào của con người làm nhiệm vụ thu nhận thông tin âm thanh?|Đôi mắt|Đôi tai|Đôi tay|Đôi chân|Đôi tai của con người làm nhiệm vụ thu nhận thông tin dạng âm thanh.
+M|🤔|Bộ phận nào của con người đóng vai trò là trung tâm xử lý thông tin để đưa ra quyết định?|Trái tim|Bộ não|Đôi chân|Đôi tay|Bộ não của con người đóng vai trò là trung tâm xử lý thông tin để đưa ra những quyết định.
 T|🧠|Thông tin giúp em đưa ra quyết định.|D|Biết thông tin thì em chọn việc làm phù hợp hơn.
 G|🔗|Nối thông tin với quyết định phù hợp|Trống báo vào lớp=Vào lớp học;Trời lạnh=Mặc áo ấm;Đèn xanh=Được đi tiếp
 O|🔢|Sắp xếp đúng trình tự|Nhận thông tin>Suy nghĩ>Quyết định>Hành động|Em nhận thông tin, suy nghĩ, quyết định rồi mới làm.
